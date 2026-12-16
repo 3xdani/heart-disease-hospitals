@@ -1,0 +1,7 @@
+"model","features","patients","disease_pct","predicted_pct","auc","auc_low","auc_high","sensitivity","specificity"
+"Logistic regression","8 shared",303,45.875,45.831,0.875,0.837,0.914,0.741,0.86
+"Logistic regression","all 13",303,45.875,45.79,0.907,0.873,0.941,0.77,0.884
+"Random forest","8 shared",303,45.875,45.466,0.868,0.828,0.907,0.77,0.841
+"Random forest","all 13",303,45.875,45.532,0.903,0.869,0.936,0.77,0.878
+"k-nearest neighbours","8 shared",303,45.875,46.613,0.86,0.818,0.901,0.727,0.817
+"k-nearest neighbours","all 13",303,45.875,44.425,0.894,0.857,0.93,0.784,0.86

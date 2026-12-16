@@ -1,0 +1,921 @@
+"hospital","age","sex","cp","trestbps","chol","fbs","restecg","thalach","exang","oldpeak","slope","ca","thal","num"
+"Cleveland",63,"Male","typical angina",145,233,1,"probable/definite hypertrophy",150,"No",2.3,"downsloping",0,"fixed defect",0
+"Cleveland",67,"Male","asymptomatic",160,286,0,"probable/definite hypertrophy",108,"Yes",1.5,"flat",3,"normal",2
+"Cleveland",67,"Male","asymptomatic",120,229,0,"probable/definite hypertrophy",129,"Yes",2.6,"flat",2,"reversable defect",1
+"Cleveland",37,"Male","non-anginal pain",130,250,0,"normal",187,"No",3.5,"downsloping",0,"normal",0
+"Cleveland",41,"Female","atypical angina",130,204,0,"probable/definite hypertrophy",172,"No",1.4,"upsloping",0,"normal",0
+"Cleveland",56,"Male","atypical angina",120,236,0,"normal",178,"No",0.8,"upsloping",0,"normal",0
+"Cleveland",62,"Female","asymptomatic",140,268,0,"probable/definite hypertrophy",160,"No",3.6,"downsloping",2,"normal",3
+"Cleveland",57,"Female","asymptomatic",120,354,0,"normal",163,"Yes",0.6,"upsloping",0,"normal",0
+"Cleveland",63,"Male","asymptomatic",130,254,0,"probable/definite hypertrophy",147,"No",1.4,"flat",1,"reversable defect",2
+"Cleveland",53,"Male","asymptomatic",140,203,1,"probable/definite hypertrophy",155,"Yes",3.1,"downsloping",0,"reversable defect",1
+"Cleveland",57,"Male","asymptomatic",140,192,0,"normal",148,"No",0.4,"flat",0,"fixed defect",0
+"Cleveland",56,"Female","atypical angina",140,294,0,"probable/definite hypertrophy",153,"No",1.3,"flat",0,"normal",0
+"Cleveland",56,"Male","non-anginal pain",130,256,1,"probable/definite hypertrophy",142,"Yes",0.6,"flat",1,"fixed defect",2
+"Cleveland",44,"Male","atypical angina",120,263,0,"normal",173,"No",0,"upsloping",0,"reversable defect",0
+"Cleveland",52,"Male","non-anginal pain",172,199,1,"normal",162,"No",0.5,"upsloping",0,"reversable defect",0
+"Cleveland",57,"Male","non-anginal pain",150,168,0,"normal",174,"No",1.6,"upsloping",0,"normal",0
+"Cleveland",48,"Male","atypical angina",110,229,0,"normal",168,"No",1,"downsloping",0,"reversable defect",1
+"Cleveland",54,"Male","asymptomatic",140,239,0,"normal",160,"No",1.2,"upsloping",0,"normal",0
+"Cleveland",48,"Female","non-anginal pain",130,275,0,"normal",139,"No",0.2,"upsloping",0,"normal",0
+"Cleveland",49,"Male","atypical angina",130,266,0,"normal",171,"No",0.6,"upsloping",0,"normal",0
+"Cleveland",64,"Male","typical angina",110,211,0,"probable/definite hypertrophy",144,"Yes",1.8,"flat",0,"normal",0
+"Cleveland",58,"Female","typical angina",150,283,1,"probable/definite hypertrophy",162,"No",1,"upsloping",0,"normal",0
+"Cleveland",58,"Male","atypical angina",120,284,0,"probable/definite hypertrophy",160,"No",1.8,"flat",0,"normal",1
+"Cleveland",58,"Male","non-anginal pain",132,224,0,"probable/definite hypertrophy",173,"No",3.2,"upsloping",2,"reversable defect",3
+"Cleveland",60,"Male","asymptomatic",130,206,0,"probable/definite hypertrophy",132,"Yes",2.4,"flat",2,"reversable defect",4
+"Cleveland",50,"Female","non-anginal pain",120,219,0,"normal",158,"No",1.6,"flat",0,"normal",0
+"Cleveland",58,"Female","non-anginal pain",120,340,0,"normal",172,"No",0,"upsloping",0,"normal",0
+"Cleveland",66,"Female","typical angina",150,226,0,"normal",114,"No",2.6,"downsloping",0,"normal",0
+"Cleveland",43,"Male","asymptomatic",150,247,0,"normal",171,"No",1.5,"upsloping",0,"normal",0
+"Cleveland",40,"Male","asymptomatic",110,167,0,"probable/definite hypertrophy",114,"Yes",2,"flat",0,"reversable defect",3
+"Cleveland",69,"Female","typical angina",140,239,0,"normal",151,"No",1.8,"upsloping",2,"normal",0
+"Cleveland",60,"Male","asymptomatic",117,230,1,"normal",160,"Yes",1.4,"upsloping",2,"reversable defect",2
+"Cleveland",64,"Male","non-anginal pain",140,335,0,"normal",158,"No",0,"upsloping",0,"normal",1
+"Cleveland",59,"Male","asymptomatic",135,234,0,"normal",161,"No",0.5,"flat",0,"reversable defect",0
+"Cleveland",44,"Male","non-anginal pain",130,233,0,"normal",179,"Yes",0.4,"upsloping",0,"normal",0
+"Cleveland",42,"Male","asymptomatic",140,226,0,"normal",178,"No",0,"upsloping",0,"normal",0
+"Cleveland",43,"Male","asymptomatic",120,177,0,"probable/definite hypertrophy",120,"Yes",2.5,"flat",0,"reversable defect",3
+"Cleveland",57,"Male","asymptomatic",150,276,0,"probable/definite hypertrophy",112,"Yes",0.6,"flat",1,"fixed defect",1
+"Cleveland",55,"Male","asymptomatic",132,353,0,"normal",132,"Yes",1.2,"flat",1,"reversable defect",3
+"Cleveland",61,"Male","non-anginal pain",150,243,1,"normal",137,"Yes",1,"flat",0,"normal",0
+"Cleveland",65,"Female","asymptomatic",150,225,0,"probable/definite hypertrophy",114,"No",1,"flat",3,"reversable defect",4
+"Cleveland",40,"Male","typical angina",140,199,0,"normal",178,"Yes",1.4,"upsloping",0,"reversable defect",0
+"Cleveland",71,"Female","atypical angina",160,302,0,"normal",162,"No",0.4,"upsloping",2,"normal",0
+"Cleveland",59,"Male","non-anginal pain",150,212,1,"normal",157,"No",1.6,"upsloping",0,"normal",0
+"Cleveland",61,"Female","asymptomatic",130,330,0,"probable/definite hypertrophy",169,"No",0,"upsloping",0,"normal",1
+"Cleveland",58,"Male","non-anginal pain",112,230,0,"probable/definite hypertrophy",165,"No",2.5,"flat",1,"reversable defect",4
+"Cleveland",51,"Male","non-anginal pain",110,175,0,"normal",123,"No",0.6,"upsloping",0,"normal",0
+"Cleveland",50,"Male","asymptomatic",150,243,0,"probable/definite hypertrophy",128,"No",2.6,"flat",0,"reversable defect",4
+"Cleveland",65,"Female","non-anginal pain",140,417,1,"probable/definite hypertrophy",157,"No",0.8,"upsloping",1,"normal",0
+"Cleveland",53,"Male","non-anginal pain",130,197,1,"probable/definite hypertrophy",152,"No",1.2,"downsloping",0,"normal",0
+"Cleveland",41,"Female","atypical angina",105,198,0,"normal",168,"No",0,"upsloping",1,"normal",0
+"Cleveland",65,"Male","asymptomatic",120,177,0,"normal",140,"No",0.4,"upsloping",0,"reversable defect",0
+"Cleveland",44,"Male","asymptomatic",112,290,0,"probable/definite hypertrophy",153,"No",0,"upsloping",1,"normal",2
+"Cleveland",44,"Male","atypical angina",130,219,0,"probable/definite hypertrophy",188,"No",0,"upsloping",0,"normal",0
+"Cleveland",60,"Male","asymptomatic",130,253,0,"normal",144,"Yes",1.4,"upsloping",1,"reversable defect",1
+"Cleveland",54,"Male","asymptomatic",124,266,0,"probable/definite hypertrophy",109,"Yes",2.2,"flat",1,"reversable defect",1
+"Cleveland",50,"Male","non-anginal pain",140,233,0,"normal",163,"No",0.6,"flat",1,"reversable defect",1
+"Cleveland",41,"Male","asymptomatic",110,172,0,"probable/definite hypertrophy",158,"No",0,"upsloping",0,"reversable defect",1
+"Cleveland",54,"Male","non-anginal pain",125,273,0,"probable/definite hypertrophy",152,"No",0.5,"downsloping",1,"normal",0
+"Cleveland",51,"Male","typical angina",125,213,0,"probable/definite hypertrophy",125,"Yes",1.4,"upsloping",1,"normal",0
+"Cleveland",51,"Female","asymptomatic",130,305,0,"normal",142,"Yes",1.2,"flat",0,"reversable defect",2
+"Cleveland",46,"Female","non-anginal pain",142,177,0,"probable/definite hypertrophy",160,"Yes",1.4,"downsloping",0,"normal",0
+"Cleveland",58,"Male","asymptomatic",128,216,0,"probable/definite hypertrophy",131,"Yes",2.2,"flat",3,"reversable defect",1
+"Cleveland",54,"Female","non-anginal pain",135,304,1,"normal",170,"No",0,"upsloping",0,"normal",0
+"Cleveland",54,"Male","asymptomatic",120,188,0,"normal",113,"No",1.4,"flat",1,"reversable defect",2
+"Cleveland",60,"Male","asymptomatic",145,282,0,"probable/definite hypertrophy",142,"Yes",2.8,"flat",2,"reversable defect",2
+"Cleveland",60,"Male","non-anginal pain",140,185,0,"probable/definite hypertrophy",155,"No",3,"flat",0,"normal",1
+"Cleveland",54,"Male","non-anginal pain",150,232,0,"probable/definite hypertrophy",165,"No",1.6,"upsloping",0,"reversable defect",0
+"Cleveland",59,"Male","asymptomatic",170,326,0,"probable/definite hypertrophy",140,"Yes",3.4,"downsloping",0,"reversable defect",2
+"Cleveland",46,"Male","non-anginal pain",150,231,0,"normal",147,"No",3.6,"flat",0,"normal",1
+"Cleveland",65,"Female","non-anginal pain",155,269,0,"normal",148,"No",0.8,"upsloping",0,"normal",0
+"Cleveland",67,"Male","asymptomatic",125,254,1,"normal",163,"No",0.2,"flat",2,"reversable defect",3
+"Cleveland",62,"Male","asymptomatic",120,267,0,"normal",99,"Yes",1.8,"flat",2,"reversable defect",1
+"Cleveland",65,"Male","asymptomatic",110,248,0,"probable/definite hypertrophy",158,"No",0.6,"upsloping",2,"fixed defect",1
+"Cleveland",44,"Male","asymptomatic",110,197,0,"probable/definite hypertrophy",177,"No",0,"upsloping",1,"normal",1
+"Cleveland",65,"Female","non-anginal pain",160,360,0,"probable/definite hypertrophy",151,"No",0.8,"upsloping",0,"normal",0
+"Cleveland",60,"Male","asymptomatic",125,258,0,"probable/definite hypertrophy",141,"Yes",2.8,"flat",1,"reversable defect",1
+"Cleveland",51,"Female","non-anginal pain",140,308,0,"probable/definite hypertrophy",142,"No",1.5,"upsloping",1,"normal",0
+"Cleveland",48,"Male","atypical angina",130,245,0,"probable/definite hypertrophy",180,"No",0.2,"flat",0,"normal",0
+"Cleveland",58,"Male","asymptomatic",150,270,0,"probable/definite hypertrophy",111,"Yes",0.8,"upsloping",0,"reversable defect",3
+"Cleveland",45,"Male","asymptomatic",104,208,0,"probable/definite hypertrophy",148,"Yes",3,"flat",0,"normal",0
+"Cleveland",53,"Female","asymptomatic",130,264,0,"probable/definite hypertrophy",143,"No",0.4,"flat",0,"normal",0
+"Cleveland",39,"Male","non-anginal pain",140,321,0,"probable/definite hypertrophy",182,"No",0,"upsloping",0,"normal",0
+"Cleveland",68,"Male","non-anginal pain",180,274,1,"probable/definite hypertrophy",150,"Yes",1.6,"flat",0,"reversable defect",3
+"Cleveland",52,"Male","atypical angina",120,325,0,"normal",172,"No",0.2,"upsloping",0,"normal",0
+"Cleveland",44,"Male","non-anginal pain",140,235,0,"probable/definite hypertrophy",180,"No",0,"upsloping",0,"normal",0
+"Cleveland",47,"Male","non-anginal pain",138,257,0,"probable/definite hypertrophy",156,"No",0,"upsloping",0,"normal",0
+"Cleveland",53,"Female","non-anginal pain",128,216,0,"probable/definite hypertrophy",115,"No",0,"upsloping",0,,0
+"Cleveland",53,"Female","asymptomatic",138,234,0,"probable/definite hypertrophy",160,"No",0,"upsloping",0,"normal",0
+"Cleveland",51,"Female","non-anginal pain",130,256,0,"probable/definite hypertrophy",149,"No",0.5,"upsloping",0,"normal",0
+"Cleveland",66,"Male","asymptomatic",120,302,0,"probable/definite hypertrophy",151,"No",0.4,"flat",0,"normal",0
+"Cleveland",62,"Female","asymptomatic",160,164,0,"probable/definite hypertrophy",145,"No",6.2,"downsloping",3,"reversable defect",3
+"Cleveland",62,"Male","non-anginal pain",130,231,0,"normal",146,"No",1.8,"flat",3,"reversable defect",0
+"Cleveland",44,"Female","non-anginal pain",108,141,0,"normal",175,"No",0.6,"flat",0,"normal",0
+"Cleveland",63,"Female","non-anginal pain",135,252,0,"probable/definite hypertrophy",172,"No",0,"upsloping",0,"normal",0
+"Cleveland",52,"Male","asymptomatic",128,255,0,"normal",161,"Yes",0,"upsloping",1,"reversable defect",1
+"Cleveland",59,"Male","asymptomatic",110,239,0,"probable/definite hypertrophy",142,"Yes",1.2,"flat",1,"reversable defect",2
+"Cleveland",60,"Female","asymptomatic",150,258,0,"probable/definite hypertrophy",157,"No",2.6,"flat",2,"reversable defect",3
+"Cleveland",52,"Male","atypical angina",134,201,0,"normal",158,"No",0.8,"upsloping",1,"normal",0
+"Cleveland",48,"Male","asymptomatic",122,222,0,"probable/definite hypertrophy",186,"No",0,"upsloping",0,"normal",0
+"Cleveland",45,"Male","asymptomatic",115,260,0,"probable/definite hypertrophy",185,"No",0,"upsloping",0,"normal",0
+"Cleveland",34,"Male","typical angina",118,182,0,"probable/definite hypertrophy",174,"No",0,"upsloping",0,"normal",0
+"Cleveland",57,"Female","asymptomatic",128,303,0,"probable/definite hypertrophy",159,"No",0,"upsloping",1,"normal",0
+"Cleveland",71,"Female","non-anginal pain",110,265,1,"probable/definite hypertrophy",130,"No",0,"upsloping",1,"normal",0
+"Cleveland",49,"Male","non-anginal pain",120,188,0,"normal",139,"No",2,"flat",3,"reversable defect",3
+"Cleveland",54,"Male","atypical angina",108,309,0,"normal",156,"No",0,"upsloping",0,"reversable defect",0
+"Cleveland",59,"Male","asymptomatic",140,177,0,"normal",162,"Yes",0,"upsloping",1,"reversable defect",2
+"Cleveland",57,"Male","non-anginal pain",128,229,0,"probable/definite hypertrophy",150,"No",0.4,"flat",1,"reversable defect",1
+"Cleveland",61,"Male","asymptomatic",120,260,0,"normal",140,"Yes",3.6,"flat",1,"reversable defect",2
+"Cleveland",39,"Male","asymptomatic",118,219,0,"normal",140,"No",1.2,"flat",0,"reversable defect",3
+"Cleveland",61,"Female","asymptomatic",145,307,0,"probable/definite hypertrophy",146,"Yes",1,"flat",0,"reversable defect",1
+"Cleveland",56,"Male","asymptomatic",125,249,1,"probable/definite hypertrophy",144,"Yes",1.2,"flat",1,"normal",1
+"Cleveland",52,"Male","typical angina",118,186,0,"probable/definite hypertrophy",190,"No",0,"flat",0,"fixed defect",0
+"Cleveland",43,"Female","asymptomatic",132,341,1,"probable/definite hypertrophy",136,"Yes",3,"flat",0,"reversable defect",2
+"Cleveland",62,"Female","non-anginal pain",130,263,0,"normal",97,"No",1.2,"flat",1,"reversable defect",2
+"Cleveland",41,"Male","atypical angina",135,203,0,"normal",132,"No",0,"flat",0,"fixed defect",0
+"Cleveland",58,"Male","non-anginal pain",140,211,1,"probable/definite hypertrophy",165,"No",0,"upsloping",0,"normal",0
+"Cleveland",35,"Female","asymptomatic",138,183,0,"normal",182,"No",1.4,"upsloping",0,"normal",0
+"Cleveland",63,"Male","asymptomatic",130,330,1,"probable/definite hypertrophy",132,"Yes",1.8,"upsloping",3,"reversable defect",3
+"Cleveland",65,"Male","asymptomatic",135,254,0,"probable/definite hypertrophy",127,"No",2.8,"flat",1,"reversable defect",2
+"Cleveland",48,"Male","asymptomatic",130,256,1,"probable/definite hypertrophy",150,"Yes",0,"upsloping",2,"reversable defect",3
+"Cleveland",63,"Female","asymptomatic",150,407,0,"probable/definite hypertrophy",154,"No",4,"flat",3,"reversable defect",4
+"Cleveland",51,"Male","non-anginal pain",100,222,0,"normal",143,"Yes",1.2,"flat",0,"normal",0
+"Cleveland",55,"Male","asymptomatic",140,217,0,"normal",111,"Yes",5.6,"downsloping",0,"reversable defect",3
+"Cleveland",65,"Male","typical angina",138,282,1,"probable/definite hypertrophy",174,"No",1.4,"flat",1,"normal",1
+"Cleveland",45,"Female","atypical angina",130,234,0,"probable/definite hypertrophy",175,"No",0.6,"flat",0,"normal",0
+"Cleveland",56,"Female","asymptomatic",200,288,1,"probable/definite hypertrophy",133,"Yes",4,"downsloping",2,"reversable defect",3
+"Cleveland",54,"Male","asymptomatic",110,239,0,"normal",126,"Yes",2.8,"flat",1,"reversable defect",3
+"Cleveland",44,"Male","atypical angina",120,220,0,"normal",170,"No",0,"upsloping",0,"normal",0
+"Cleveland",62,"Female","asymptomatic",124,209,0,"normal",163,"No",0,"upsloping",0,"normal",0
+"Cleveland",54,"Male","non-anginal pain",120,258,0,"probable/definite hypertrophy",147,"No",0.4,"flat",0,"reversable defect",0
+"Cleveland",51,"Male","non-anginal pain",94,227,0,"normal",154,"Yes",0,"upsloping",1,"reversable defect",0
+"Cleveland",29,"Male","atypical angina",130,204,0,"probable/definite hypertrophy",202,"No",0,"upsloping",0,"normal",0
+"Cleveland",51,"Male","asymptomatic",140,261,0,"probable/definite hypertrophy",186,"Yes",0,"upsloping",0,"normal",0
+"Cleveland",43,"Female","non-anginal pain",122,213,0,"normal",165,"No",0.2,"flat",0,"normal",0
+"Cleveland",55,"Female","atypical angina",135,250,0,"probable/definite hypertrophy",161,"No",1.4,"flat",0,"normal",0
+"Cleveland",70,"Male","asymptomatic",145,174,0,"normal",125,"Yes",2.6,"downsloping",0,"reversable defect",4
+"Cleveland",62,"Male","atypical angina",120,281,0,"probable/definite hypertrophy",103,"No",1.4,"flat",1,"reversable defect",3
+"Cleveland",35,"Male","asymptomatic",120,198,0,"normal",130,"Yes",1.6,"flat",0,"reversable defect",1
+"Cleveland",51,"Male","non-anginal pain",125,245,1,"probable/definite hypertrophy",166,"No",2.4,"flat",0,"normal",0
+"Cleveland",59,"Male","atypical angina",140,221,0,"normal",164,"Yes",0,"upsloping",0,"normal",0
+"Cleveland",59,"Male","typical angina",170,288,0,"probable/definite hypertrophy",159,"No",0.2,"flat",0,"reversable defect",1
+"Cleveland",52,"Male","atypical angina",128,205,1,"normal",184,"No",0,"upsloping",0,"normal",0
+"Cleveland",64,"Male","non-anginal pain",125,309,0,"normal",131,"Yes",1.8,"flat",0,"reversable defect",1
+"Cleveland",58,"Male","non-anginal pain",105,240,0,"probable/definite hypertrophy",154,"Yes",0.6,"flat",0,"reversable defect",0
+"Cleveland",47,"Male","non-anginal pain",108,243,0,"normal",152,"No",0,"upsloping",0,"normal",1
+"Cleveland",57,"Male","asymptomatic",165,289,1,"probable/definite hypertrophy",124,"No",1,"flat",3,"reversable defect",4
+"Cleveland",41,"Male","non-anginal pain",112,250,0,"normal",179,"No",0,"upsloping",0,"normal",0
+"Cleveland",45,"Male","atypical angina",128,308,0,"probable/definite hypertrophy",170,"No",0,"upsloping",0,"normal",0
+"Cleveland",60,"Female","non-anginal pain",102,318,0,"normal",160,"No",0,"upsloping",1,"normal",0
+"Cleveland",52,"Male","typical angina",152,298,1,"normal",178,"No",1.2,"flat",0,"reversable defect",0
+"Cleveland",42,"Female","asymptomatic",102,265,0,"probable/definite hypertrophy",122,"No",0.6,"flat",0,"normal",0
+"Cleveland",67,"Female","non-anginal pain",115,564,0,"probable/definite hypertrophy",160,"No",1.6,"flat",0,"reversable defect",0
+"Cleveland",55,"Male","asymptomatic",160,289,0,"probable/definite hypertrophy",145,"Yes",0.8,"flat",1,"reversable defect",4
+"Cleveland",64,"Male","asymptomatic",120,246,0,"probable/definite hypertrophy",96,"Yes",2.2,"downsloping",1,"normal",3
+"Cleveland",70,"Male","asymptomatic",130,322,0,"probable/definite hypertrophy",109,"No",2.4,"flat",3,"normal",1
+"Cleveland",51,"Male","asymptomatic",140,299,0,"normal",173,"Yes",1.6,"upsloping",0,"reversable defect",1
+"Cleveland",58,"Male","asymptomatic",125,300,0,"probable/definite hypertrophy",171,"No",0,"upsloping",2,"reversable defect",1
+"Cleveland",60,"Male","asymptomatic",140,293,0,"probable/definite hypertrophy",170,"No",1.2,"flat",2,"reversable defect",2
+"Cleveland",68,"Male","non-anginal pain",118,277,0,"normal",151,"No",1,"upsloping",1,"reversable defect",0
+"Cleveland",46,"Male","atypical angina",101,197,1,"normal",156,"No",0,"upsloping",0,"reversable defect",0
+"Cleveland",77,"Male","asymptomatic",125,304,0,"probable/definite hypertrophy",162,"Yes",0,"upsloping",3,"normal",4
+"Cleveland",54,"Female","non-anginal pain",110,214,0,"normal",158,"No",1.6,"flat",0,"normal",0
+"Cleveland",58,"Female","asymptomatic",100,248,0,"probable/definite hypertrophy",122,"No",1,"flat",0,"normal",0
+"Cleveland",48,"Male","non-anginal pain",124,255,1,"normal",175,"No",0,"upsloping",2,"normal",0
+"Cleveland",57,"Male","asymptomatic",132,207,0,"normal",168,"Yes",0,"upsloping",0,"reversable defect",0
+"Cleveland",52,"Male","non-anginal pain",138,223,0,"normal",169,"No",0,"upsloping",,"normal",0
+"Cleveland",54,"Female","atypical angina",132,288,1,"probable/definite hypertrophy",159,"Yes",0,"upsloping",1,"normal",0
+"Cleveland",35,"Male","asymptomatic",126,282,0,"probable/definite hypertrophy",156,"Yes",0,"upsloping",0,"reversable defect",1
+"Cleveland",45,"Female","atypical angina",112,160,0,"normal",138,"No",0,"flat",0,"normal",0
+"Cleveland",70,"Male","non-anginal pain",160,269,0,"normal",112,"Yes",2.9,"flat",1,"reversable defect",3
+"Cleveland",53,"Male","asymptomatic",142,226,0,"probable/definite hypertrophy",111,"Yes",0,"upsloping",0,"reversable defect",0
+"Cleveland",59,"Female","asymptomatic",174,249,0,"normal",143,"Yes",0,"flat",0,"normal",1
+"Cleveland",62,"Female","asymptomatic",140,394,0,"probable/definite hypertrophy",157,"No",1.2,"flat",0,"normal",0
+"Cleveland",64,"Male","asymptomatic",145,212,0,"probable/definite hypertrophy",132,"No",2,"flat",2,"fixed defect",4
+"Cleveland",57,"Male","asymptomatic",152,274,0,"normal",88,"Yes",1.2,"flat",1,"reversable defect",1
+"Cleveland",52,"Male","asymptomatic",108,233,1,"normal",147,"No",0.1,"upsloping",3,"reversable defect",0
+"Cleveland",56,"Male","asymptomatic",132,184,0,"probable/definite hypertrophy",105,"Yes",2.1,"flat",1,"fixed defect",1
+"Cleveland",43,"Male","non-anginal pain",130,315,0,"normal",162,"No",1.9,"upsloping",1,"normal",0
+"Cleveland",53,"Male","non-anginal pain",130,246,1,"probable/definite hypertrophy",173,"No",0,"upsloping",3,"normal",0
+"Cleveland",48,"Male","asymptomatic",124,274,0,"probable/definite hypertrophy",166,"No",0.5,"flat",0,"reversable defect",3
+"Cleveland",56,"Female","asymptomatic",134,409,0,"probable/definite hypertrophy",150,"Yes",1.9,"flat",2,"reversable defect",2
+"Cleveland",42,"Male","typical angina",148,244,0,"probable/definite hypertrophy",178,"No",0.8,"upsloping",2,"normal",0
+"Cleveland",59,"Male","typical angina",178,270,0,"probable/definite hypertrophy",145,"No",4.2,"downsloping",0,"reversable defect",0
+"Cleveland",60,"Female","asymptomatic",158,305,0,"probable/definite hypertrophy",161,"No",0,"upsloping",0,"normal",1
+"Cleveland",63,"Female","atypical angina",140,195,0,"normal",179,"No",0,"upsloping",2,"normal",0
+"Cleveland",42,"Male","non-anginal pain",120,240,1,"normal",194,"No",0.8,"downsloping",0,"reversable defect",0
+"Cleveland",66,"Male","atypical angina",160,246,0,"normal",120,"Yes",0,"flat",3,"fixed defect",2
+"Cleveland",54,"Male","atypical angina",192,283,0,"probable/definite hypertrophy",195,"No",0,"upsloping",1,"reversable defect",1
+"Cleveland",69,"Male","non-anginal pain",140,254,0,"probable/definite hypertrophy",146,"No",2,"flat",3,"reversable defect",2
+"Cleveland",50,"Male","non-anginal pain",129,196,0,"normal",163,"No",0,"upsloping",0,"normal",0
+"Cleveland",51,"Male","asymptomatic",140,298,0,"normal",122,"Yes",4.2,"flat",3,"reversable defect",3
+"Cleveland",43,"Male","asymptomatic",132,247,1,"probable/definite hypertrophy",143,"Yes",0.1,"flat",,"reversable defect",1
+"Cleveland",62,"Female","asymptomatic",138,294,1,"normal",106,"No",1.9,"flat",3,"normal",2
+"Cleveland",68,"Female","non-anginal pain",120,211,0,"probable/definite hypertrophy",115,"No",1.5,"flat",0,"normal",0
+"Cleveland",67,"Male","asymptomatic",100,299,0,"probable/definite hypertrophy",125,"Yes",0.9,"flat",2,"normal",3
+"Cleveland",69,"Male","typical angina",160,234,1,"probable/definite hypertrophy",131,"No",0.1,"flat",1,"normal",0
+"Cleveland",45,"Female","asymptomatic",138,236,0,"probable/definite hypertrophy",152,"Yes",0.2,"flat",0,"normal",0
+"Cleveland",50,"Female","atypical angina",120,244,0,"normal",162,"No",1.1,"upsloping",0,"normal",0
+"Cleveland",59,"Male","typical angina",160,273,0,"probable/definite hypertrophy",125,"No",0,"upsloping",0,"normal",1
+"Cleveland",50,"Female","asymptomatic",110,254,0,"probable/definite hypertrophy",159,"No",0,"upsloping",0,"normal",0
+"Cleveland",64,"Female","asymptomatic",180,325,0,"normal",154,"Yes",0,"upsloping",0,"normal",0
+"Cleveland",57,"Male","non-anginal pain",150,126,1,"normal",173,"No",0.2,"upsloping",1,"reversable defect",0
+"Cleveland",64,"Female","non-anginal pain",140,313,0,"normal",133,"No",0.2,"upsloping",0,"reversable defect",0
+"Cleveland",43,"Male","asymptomatic",110,211,0,"normal",161,"No",0,"upsloping",0,"reversable defect",0
+"Cleveland",45,"Male","asymptomatic",142,309,0,"probable/definite hypertrophy",147,"Yes",0,"flat",3,"reversable defect",3
+"Cleveland",58,"Male","asymptomatic",128,259,0,"probable/definite hypertrophy",130,"Yes",3,"flat",2,"reversable defect",3
+"Cleveland",50,"Male","asymptomatic",144,200,0,"probable/definite hypertrophy",126,"Yes",0.9,"flat",0,"reversable defect",3
+"Cleveland",55,"Male","atypical angina",130,262,0,"normal",155,"No",0,"upsloping",0,"normal",0
+"Cleveland",62,"Female","asymptomatic",150,244,0,"normal",154,"Yes",1.4,"flat",0,"normal",1
+"Cleveland",37,"Female","non-anginal pain",120,215,0,"normal",170,"No",0,"upsloping",0,"normal",0
+"Cleveland",38,"Male","typical angina",120,231,0,"normal",182,"Yes",3.8,"flat",0,"reversable defect",4
+"Cleveland",41,"Male","non-anginal pain",130,214,0,"probable/definite hypertrophy",168,"No",2,"flat",0,"normal",0
+"Cleveland",66,"Female","asymptomatic",178,228,1,"normal",165,"Yes",1,"flat",2,"reversable defect",3
+"Cleveland",52,"Male","asymptomatic",112,230,0,"normal",160,"No",0,"upsloping",1,"normal",1
+"Cleveland",56,"Male","typical angina",120,193,0,"probable/definite hypertrophy",162,"No",1.9,"flat",0,"reversable defect",0
+"Cleveland",46,"Female","atypical angina",105,204,0,"normal",172,"No",0,"upsloping",0,"normal",0
+"Cleveland",46,"Female","asymptomatic",138,243,0,"probable/definite hypertrophy",152,"Yes",0,"flat",0,"normal",0
+"Cleveland",64,"Female","asymptomatic",130,303,0,"normal",122,"No",2,"flat",2,"normal",0
+"Cleveland",59,"Male","asymptomatic",138,271,0,"probable/definite hypertrophy",182,"No",0,"upsloping",0,"normal",0
+"Cleveland",41,"Female","non-anginal pain",112,268,0,"probable/definite hypertrophy",172,"Yes",0,"upsloping",0,"normal",0
+"Cleveland",54,"Female","non-anginal pain",108,267,0,"probable/definite hypertrophy",167,"No",0,"upsloping",0,"normal",0
+"Cleveland",39,"Female","non-anginal pain",94,199,0,"normal",179,"No",0,"upsloping",0,"normal",0
+"Cleveland",53,"Male","asymptomatic",123,282,0,"normal",95,"Yes",2,"flat",2,"reversable defect",3
+"Cleveland",63,"Female","asymptomatic",108,269,0,"normal",169,"Yes",1.8,"flat",2,"normal",1
+"Cleveland",34,"Female","atypical angina",118,210,0,"normal",192,"No",0.7,"upsloping",0,"normal",0
+"Cleveland",47,"Male","asymptomatic",112,204,0,"normal",143,"No",0.1,"upsloping",0,"normal",0
+"Cleveland",67,"Female","non-anginal pain",152,277,0,"normal",172,"No",0,"upsloping",1,"normal",0
+"Cleveland",54,"Male","asymptomatic",110,206,0,"probable/definite hypertrophy",108,"Yes",0,"flat",1,"normal",3
+"Cleveland",66,"Male","asymptomatic",112,212,0,"probable/definite hypertrophy",132,"Yes",0.1,"upsloping",1,"normal",2
+"Cleveland",52,"Female","non-anginal pain",136,196,0,"probable/definite hypertrophy",169,"No",0.1,"flat",0,"normal",0
+"Cleveland",55,"Female","asymptomatic",180,327,0,"ST-T wave abnormality",117,"Yes",3.4,"flat",0,"normal",2
+"Cleveland",49,"Male","non-anginal pain",118,149,0,"probable/definite hypertrophy",126,"No",0.8,"upsloping",3,"normal",1
+"Cleveland",74,"Female","atypical angina",120,269,0,"probable/definite hypertrophy",121,"Yes",0.2,"upsloping",1,"normal",0
+"Cleveland",54,"Female","non-anginal pain",160,201,0,"normal",163,"No",0,"upsloping",1,"normal",0
+"Cleveland",54,"Male","asymptomatic",122,286,0,"probable/definite hypertrophy",116,"Yes",3.2,"flat",2,"normal",3
+"Cleveland",56,"Male","asymptomatic",130,283,1,"probable/definite hypertrophy",103,"Yes",1.6,"downsloping",0,"reversable defect",2
+"Cleveland",46,"Male","asymptomatic",120,249,0,"probable/definite hypertrophy",144,"No",0.8,"upsloping",0,"reversable defect",1
+"Cleveland",49,"Female","atypical angina",134,271,0,"normal",162,"No",0,"flat",0,"normal",0
+"Cleveland",42,"Male","atypical angina",120,295,0,"normal",162,"No",0,"upsloping",0,"normal",0
+"Cleveland",41,"Male","atypical angina",110,235,0,"normal",153,"No",0,"upsloping",0,"normal",0
+"Cleveland",41,"Female","atypical angina",126,306,0,"normal",163,"No",0,"upsloping",0,"normal",0
+"Cleveland",49,"Female","asymptomatic",130,269,0,"normal",163,"No",0,"upsloping",0,"normal",0
+"Cleveland",61,"Male","typical angina",134,234,0,"normal",145,"No",2.6,"flat",2,"normal",2
+"Cleveland",60,"Female","non-anginal pain",120,178,1,"normal",96,"No",0,"upsloping",0,"normal",0
+"Cleveland",67,"Male","asymptomatic",120,237,0,"normal",71,"No",1,"flat",0,"normal",2
+"Cleveland",58,"Male","asymptomatic",100,234,0,"normal",156,"No",0.1,"upsloping",1,"reversable defect",2
+"Cleveland",47,"Male","asymptomatic",110,275,0,"probable/definite hypertrophy",118,"Yes",1,"flat",1,"normal",1
+"Cleveland",52,"Male","asymptomatic",125,212,0,"normal",168,"No",1,"upsloping",2,"reversable defect",3
+"Cleveland",62,"Male","atypical angina",128,208,1,"probable/definite hypertrophy",140,"No",0,"upsloping",0,"normal",0
+"Cleveland",57,"Male","asymptomatic",110,201,0,"normal",126,"Yes",1.5,"flat",0,"fixed defect",0
+"Cleveland",58,"Male","asymptomatic",146,218,0,"normal",105,"No",2,"flat",1,"reversable defect",1
+"Cleveland",64,"Male","asymptomatic",128,263,0,"normal",105,"Yes",0.2,"flat",1,"reversable defect",0
+"Cleveland",51,"Female","non-anginal pain",120,295,0,"probable/definite hypertrophy",157,"No",0.6,"upsloping",0,"normal",0
+"Cleveland",43,"Male","asymptomatic",115,303,0,"normal",181,"No",1.2,"flat",0,"normal",0
+"Cleveland",42,"Female","non-anginal pain",120,209,0,"normal",173,"No",0,"flat",0,"normal",0
+"Cleveland",67,"Female","asymptomatic",106,223,0,"normal",142,"No",0.3,"upsloping",2,"normal",0
+"Cleveland",76,"Female","non-anginal pain",140,197,0,"ST-T wave abnormality",116,"No",1.1,"flat",0,"normal",0
+"Cleveland",70,"Male","atypical angina",156,245,0,"probable/definite hypertrophy",143,"No",0,"upsloping",0,"normal",0
+"Cleveland",57,"Male","atypical angina",124,261,0,"normal",141,"No",0.3,"upsloping",0,"reversable defect",1
+"Cleveland",44,"Female","non-anginal pain",118,242,0,"normal",149,"No",0.3,"flat",1,"normal",0
+"Cleveland",58,"Female","atypical angina",136,319,1,"probable/definite hypertrophy",152,"No",0,"upsloping",2,"normal",3
+"Cleveland",60,"Female","typical angina",150,240,0,"normal",171,"No",0.9,"upsloping",0,"normal",0
+"Cleveland",44,"Male","non-anginal pain",120,226,0,"normal",169,"No",0,"upsloping",0,"normal",0
+"Cleveland",61,"Male","asymptomatic",138,166,0,"probable/definite hypertrophy",125,"Yes",3.6,"flat",1,"normal",4
+"Cleveland",42,"Male","asymptomatic",136,315,0,"normal",125,"Yes",1.8,"flat",0,"fixed defect",2
+"Cleveland",52,"Male","asymptomatic",128,204,1,"normal",156,"Yes",1,"flat",0,,2
+"Cleveland",59,"Male","non-anginal pain",126,218,1,"normal",134,"No",2.2,"flat",1,"fixed defect",2
+"Cleveland",40,"Male","asymptomatic",152,223,0,"normal",181,"No",0,"upsloping",0,"reversable defect",1
+"Cleveland",42,"Male","non-anginal pain",130,180,0,"normal",150,"No",0,"upsloping",0,"normal",0
+"Cleveland",61,"Male","asymptomatic",140,207,0,"probable/definite hypertrophy",138,"Yes",1.9,"upsloping",1,"reversable defect",1
+"Cleveland",66,"Male","asymptomatic",160,228,0,"probable/definite hypertrophy",138,"No",2.3,"upsloping",0,"fixed defect",0
+"Cleveland",46,"Male","asymptomatic",140,311,0,"normal",120,"Yes",1.8,"flat",2,"reversable defect",2
+"Cleveland",71,"Female","asymptomatic",112,149,0,"normal",125,"No",1.6,"flat",0,"normal",0
+"Cleveland",59,"Male","typical angina",134,204,0,"normal",162,"No",0.8,"upsloping",2,"normal",1
+"Cleveland",64,"Male","typical angina",170,227,0,"probable/definite hypertrophy",155,"No",0.6,"flat",0,"reversable defect",0
+"Cleveland",66,"Female","non-anginal pain",146,278,0,"probable/definite hypertrophy",152,"No",0,"flat",1,"normal",0
+"Cleveland",39,"Female","non-anginal pain",138,220,0,"normal",152,"No",0,"flat",0,"normal",0
+"Cleveland",57,"Male","atypical angina",154,232,0,"probable/definite hypertrophy",164,"No",0,"upsloping",1,"normal",1
+"Cleveland",58,"Female","asymptomatic",130,197,0,"normal",131,"No",0.6,"flat",0,"normal",0
+"Cleveland",57,"Male","asymptomatic",110,335,0,"normal",143,"Yes",3,"flat",1,"reversable defect",2
+"Cleveland",47,"Male","non-anginal pain",130,253,0,"normal",179,"No",0,"upsloping",0,"normal",0
+"Cleveland",55,"Female","asymptomatic",128,205,0,"ST-T wave abnormality",130,"Yes",2,"flat",1,"reversable defect",3
+"Cleveland",35,"Male","atypical angina",122,192,0,"normal",174,"No",0,"upsloping",0,"normal",0
+"Cleveland",61,"Male","asymptomatic",148,203,0,"normal",161,"No",0,"upsloping",1,"reversable defect",2
+"Cleveland",58,"Male","asymptomatic",114,318,0,"ST-T wave abnormality",140,"No",4.4,"downsloping",3,"fixed defect",4
+"Cleveland",58,"Female","asymptomatic",170,225,1,"probable/definite hypertrophy",146,"Yes",2.8,"flat",2,"fixed defect",2
+"Cleveland",58,"Male","atypical angina",125,220,0,"normal",144,"No",0.4,"flat",,"reversable defect",0
+"Cleveland",56,"Male","atypical angina",130,221,0,"probable/definite hypertrophy",163,"No",0,"upsloping",0,"reversable defect",0
+"Cleveland",56,"Male","atypical angina",120,240,0,"normal",169,"No",0,"downsloping",0,"normal",0
+"Cleveland",67,"Male","non-anginal pain",152,212,0,"probable/definite hypertrophy",150,"No",0.8,"flat",0,"reversable defect",1
+"Cleveland",55,"Female","atypical angina",132,342,0,"normal",166,"No",1.2,"upsloping",0,"normal",0
+"Cleveland",44,"Male","asymptomatic",120,169,0,"normal",144,"Yes",2.8,"downsloping",0,"fixed defect",2
+"Cleveland",63,"Male","asymptomatic",140,187,0,"probable/definite hypertrophy",144,"Yes",4,"upsloping",2,"reversable defect",2
+"Cleveland",63,"Female","asymptomatic",124,197,0,"normal",136,"Yes",0,"flat",0,"normal",1
+"Cleveland",41,"Male","atypical angina",120,157,0,"normal",182,"No",0,"upsloping",0,"normal",0
+"Cleveland",59,"Male","asymptomatic",164,176,1,"probable/definite hypertrophy",90,"No",1,"flat",2,"fixed defect",3
+"Cleveland",57,"Female","asymptomatic",140,241,0,"normal",123,"Yes",0.2,"flat",0,"reversable defect",1
+"Cleveland",45,"Male","typical angina",110,264,0,"normal",132,"No",1.2,"flat",0,"reversable defect",1
+"Cleveland",68,"Male","asymptomatic",144,193,1,"normal",141,"No",3.4,"flat",2,"reversable defect",2
+"Cleveland",57,"Male","asymptomatic",130,131,0,"normal",115,"Yes",1.2,"flat",1,"reversable defect",3
+"Cleveland",57,"Female","atypical angina",130,236,0,"probable/definite hypertrophy",174,"No",0,"flat",1,"normal",1
+"Cleveland",38,"Male","non-anginal pain",138,175,0,"normal",173,"No",0,"upsloping",,"normal",0
+"Budapest",28,"Male","atypical angina",130,132,0,"probable/definite hypertrophy",185,"No",0,,,,0
+"Budapest",29,"Male","atypical angina",120,243,0,"normal",160,"No",0,,,,0
+"Budapest",29,"Male","atypical angina",140,,0,"normal",170,"No",0,,,,0
+"Budapest",30,"Female","typical angina",170,237,0,"ST-T wave abnormality",170,"No",0,,,"fixed defect",0
+"Budapest",31,"Female","atypical angina",100,219,0,"ST-T wave abnormality",150,"No",0,,,,0
+"Budapest",32,"Female","atypical angina",105,198,0,"normal",165,"No",0,,,,0
+"Budapest",32,"Male","atypical angina",110,225,0,"normal",184,"No",0,,,,0
+"Budapest",32,"Male","atypical angina",125,254,0,"normal",155,"No",0,,,,0
+"Budapest",33,"Male","non-anginal pain",120,298,0,"normal",185,"No",0,,,,0
+"Budapest",34,"Female","atypical angina",130,161,0,"normal",190,"No",0,,,,0
+"Budapest",34,"Male","atypical angina",150,214,0,"ST-T wave abnormality",168,"No",0,,,,0
+"Budapest",34,"Male","atypical angina",98,220,0,"normal",150,"No",0,,,,0
+"Budapest",35,"Female","typical angina",120,160,0,"ST-T wave abnormality",185,"No",0,,,,0
+"Budapest",35,"Female","asymptomatic",140,167,0,"normal",150,"No",0,,,,0
+"Budapest",35,"Male","atypical angina",120,308,0,"probable/definite hypertrophy",180,"No",0,,,,0
+"Budapest",35,"Male","atypical angina",150,264,0,"normal",168,"No",0,,,,0
+"Budapest",36,"Male","atypical angina",120,166,0,"normal",180,"No",0,,,,0
+"Budapest",36,"Male","non-anginal pain",112,340,0,"normal",184,"No",1,"flat",,"normal",0
+"Budapest",36,"Male","non-anginal pain",130,209,0,"normal",178,"No",0,,,,0
+"Budapest",36,"Male","non-anginal pain",150,160,0,"normal",172,"No",0,,,,0
+"Budapest",37,"Female","atypical angina",120,260,0,"normal",130,"No",0,,,,0
+"Budapest",37,"Female","non-anginal pain",130,211,0,"normal",142,"No",0,,,,0
+"Budapest",37,"Female","asymptomatic",130,173,0,"ST-T wave abnormality",184,"No",0,,,,0
+"Budapest",37,"Male","atypical angina",130,283,0,"ST-T wave abnormality",98,"No",0,,,,0
+"Budapest",37,"Male","non-anginal pain",130,194,0,"normal",150,"No",0,,,,0
+"Budapest",37,"Male","asymptomatic",120,223,0,"normal",168,"No",0,,,"normal",0
+"Budapest",37,"Male","asymptomatic",130,315,0,"normal",158,"No",0,,,,0
+"Budapest",38,"Female","atypical angina",120,275,,"normal",129,"No",0,,,,0
+"Budapest",38,"Male","atypical angina",140,297,0,"normal",150,"No",0,,,,0
+"Budapest",38,"Male","non-anginal pain",145,292,0,"normal",130,"No",0,,,,0
+"Budapest",39,"Female","non-anginal pain",110,182,0,"ST-T wave abnormality",180,"No",0,,,,0
+"Budapest",39,"Male","atypical angina",120,,0,"ST-T wave abnormality",146,"No",2,"upsloping",,,0
+"Budapest",39,"Male","atypical angina",120,200,0,"normal",160,"Yes",1,"flat",,,0
+"Budapest",39,"Male","atypical angina",120,204,0,"normal",145,"No",0,,,,0
+"Budapest",39,"Male","atypical angina",130,,0,"normal",120,"No",0,,,,0
+"Budapest",39,"Male","atypical angina",190,241,0,"normal",106,"No",0,,,,0
+"Budapest",39,"Male","non-anginal pain",120,339,0,"normal",170,"No",0,,,,0
+"Budapest",39,"Male","non-anginal pain",160,147,1,"normal",160,"No",0,,,,0
+"Budapest",39,"Male","asymptomatic",110,273,0,"normal",132,"No",0,,,,0
+"Budapest",39,"Male","asymptomatic",130,307,0,"normal",140,"No",0,,,,0
+"Budapest",40,"Male","atypical angina",130,275,0,"normal",150,"No",0,,,,0
+"Budapest",40,"Male","atypical angina",140,289,0,"normal",172,"No",0,,,,0
+"Budapest",40,"Male","non-anginal pain",130,215,0,"normal",138,"No",0,,,,0
+"Budapest",40,"Male","non-anginal pain",130,281,0,"normal",167,"No",0,,,,0
+"Budapest",40,"Male","non-anginal pain",140,,0,"normal",188,"No",0,,,,0
+"Budapest",41,"Female","atypical angina",110,250,0,"ST-T wave abnormality",142,"No",0,,,,0
+"Budapest",41,"Female","atypical angina",125,184,0,"normal",180,"No",0,,,,0
+"Budapest",41,"Female","atypical angina",130,245,0,"normal",150,"No",0,,,,0
+"Budapest",41,"Male","atypical angina",120,291,0,"ST-T wave abnormality",160,"No",0,,,,0
+"Budapest",41,"Male","atypical angina",120,295,0,"normal",170,"No",0,,,,0
+"Budapest",41,"Male","atypical angina",125,269,0,"normal",144,"No",0,,,,0
+"Budapest",41,"Male","asymptomatic",112,250,0,"normal",142,"No",0,,,,0
+"Budapest",42,"Female","non-anginal pain",115,211,0,"ST-T wave abnormality",137,"No",0,,,,0
+"Budapest",42,"Male","atypical angina",120,196,0,"normal",150,"No",0,,,,0
+"Budapest",42,"Male","atypical angina",120,198,0,"normal",155,"No",0,,,,0
+"Budapest",42,"Male","atypical angina",150,268,0,"normal",136,"No",0,,,,0
+"Budapest",42,"Male","non-anginal pain",120,228,0,"normal",152,"Yes",1.5,"flat",,,0
+"Budapest",42,"Male","non-anginal pain",160,147,0,"normal",146,"No",0,,,,0
+"Budapest",42,"Male","asymptomatic",140,358,0,"normal",170,"No",0,,,,0
+"Budapest",43,"Female","typical angina",100,223,0,"normal",142,"No",0,,,,0
+"Budapest",43,"Female","atypical angina",120,201,0,"normal",165,"No",0,,,,0
+"Budapest",43,"Female","atypical angina",120,215,0,"ST-T wave abnormality",175,"No",0,,,,0
+"Budapest",43,"Female","atypical angina",120,249,0,"ST-T wave abnormality",176,"No",0,,,,0
+"Budapest",43,"Female","atypical angina",120,266,0,"normal",118,"No",0,,,,0
+"Budapest",43,"Female","atypical angina",150,186,0,"normal",154,"No",0,,,,0
+"Budapest",43,"Female","non-anginal pain",150,,0,"normal",175,"No",0,,,"normal",0
+"Budapest",43,"Male","atypical angina",142,207,0,"normal",138,"No",0,,,,0
+"Budapest",44,"Female","asymptomatic",120,218,0,"ST-T wave abnormality",115,"No",0,,,,0
+"Budapest",44,"Male","atypical angina",120,184,0,"normal",142,"No",1,"flat",,,0
+"Budapest",44,"Male","atypical angina",130,215,0,"normal",135,"No",0,,,,0
+"Budapest",44,"Male","asymptomatic",150,412,0,"normal",170,"No",0,,,,0
+"Budapest",45,"Female","atypical angina",130,237,0,"normal",170,"No",0,,,,0
+"Budapest",45,"Female","atypical angina",180,,0,"normal",180,"No",0,,,,0
+"Budapest",45,"Female","asymptomatic",132,297,0,"normal",144,"No",0,,,,0
+"Budapest",45,"Male","atypical angina",140,224,1,"normal",122,"No",0,,,,0
+"Budapest",45,"Male","non-anginal pain",135,,0,"normal",110,"No",0,,,,0
+"Budapest",45,"Male","asymptomatic",120,225,0,"normal",140,"No",0,,,,0
+"Budapest",45,"Male","asymptomatic",140,224,0,"normal",144,"No",0,,,,0
+"Budapest",46,"Female","asymptomatic",130,238,0,"normal",90,"No",0,,,,0
+"Budapest",46,"Male","atypical angina",140,275,0,"normal",165,"Yes",0,,,,0
+"Budapest",46,"Male","non-anginal pain",120,230,0,"normal",150,"No",0,,,,0
+"Budapest",46,"Male","non-anginal pain",150,163,,"normal",116,"No",0,,,,0
+"Budapest",46,"Male","asymptomatic",110,238,0,"ST-T wave abnormality",140,"Yes",1,"flat",,"normal",0
+"Budapest",46,"Male","asymptomatic",110,240,0,"ST-T wave abnormality",140,"No",0,,,"normal",0
+"Budapest",46,"Male","asymptomatic",180,280,0,"ST-T wave abnormality",120,"No",0,,,,0
+"Budapest",47,"Female","atypical angina",140,257,0,"normal",135,"No",1,"upsloping",,,0
+"Budapest",47,"Female","non-anginal pain",130,,0,"normal",145,"No",2,"flat",,,0
+"Budapest",47,"Male","typical angina",110,249,0,"normal",150,"No",0,,,,0
+"Budapest",47,"Male","atypical angina",160,263,0,"normal",174,"No",0,,,,0
+"Budapest",47,"Male","asymptomatic",140,276,1,"normal",125,"Yes",0,,,,0
+"Budapest",48,"Female","atypical angina",,308,0,"ST-T wave abnormality",,,2,"upsloping",,,0
+"Budapest",48,"Female","atypical angina",120,,1,"ST-T wave abnormality",148,"No",0,,,,0
+"Budapest",48,"Female","atypical angina",120,284,0,"normal",120,"No",0,,,,0
+"Budapest",48,"Female","non-anginal pain",120,195,0,"normal",125,"No",0,,,,0
+"Budapest",48,"Female","asymptomatic",108,163,0,"normal",175,"No",2,"upsloping",,,0
+"Budapest",48,"Female","asymptomatic",120,254,0,"ST-T wave abnormality",110,"No",0,,,,0
+"Budapest",48,"Female","asymptomatic",150,227,0,"normal",130,"Yes",1,"flat",,,0
+"Budapest",48,"Male","atypical angina",100,,0,"normal",100,"No",0,,,,0
+"Budapest",48,"Male","atypical angina",130,245,0,"normal",160,"No",0,,,,0
+"Budapest",48,"Male","atypical angina",140,238,0,"normal",118,"No",0,,,,0
+"Budapest",48,"Male","non-anginal pain",110,211,0,"normal",138,"No",0,,,"fixed defect",0
+"Budapest",49,"Female","atypical angina",110,,0,"normal",160,"No",0,,,,0
+"Budapest",49,"Female","atypical angina",110,,0,"normal",160,"No",0,,,,0
+"Budapest",49,"Female","atypical angina",124,201,0,"normal",164,"No",0,,,,0
+"Budapest",49,"Female","non-anginal pain",130,207,0,"ST-T wave abnormality",135,"No",0,,,,0
+"Budapest",49,"Male","atypical angina",100,253,0,"normal",174,"No",0,,,,0
+"Budapest",49,"Male","non-anginal pain",140,187,0,"normal",172,"No",0,,,,0
+"Budapest",49,"Male","asymptomatic",120,297,,"normal",132,"No",1,"flat",,,0
+"Budapest",49,"Male","asymptomatic",140,,0,"normal",130,"No",0,,,,0
+"Budapest",50,"Female","atypical angina",110,202,0,"normal",145,"No",0,,,,0
+"Budapest",50,"Female","asymptomatic",120,328,0,"normal",110,"Yes",1,"flat",,,0
+"Budapest",50,"Male","atypical angina",120,168,0,"normal",160,"No",0,,0,,0
+"Budapest",50,"Male","atypical angina",140,216,0,"normal",170,"No",0,,,"normal",0
+"Budapest",50,"Male","atypical angina",170,209,0,"ST-T wave abnormality",116,"No",0,,,,0
+"Budapest",50,"Male","asymptomatic",140,129,0,"normal",135,"No",0,,,,0
+"Budapest",50,"Male","asymptomatic",150,215,0,"normal",140,"Yes",0,,,,0
+"Budapest",51,"Female","atypical angina",160,194,0,"normal",170,"No",0,,,,0
+"Budapest",51,"Female","non-anginal pain",110,190,0,"normal",120,"No",0,,,,0
+"Budapest",51,"Female","non-anginal pain",130,220,0,"normal",160,"Yes",2,"upsloping",,,0
+"Budapest",51,"Female","non-anginal pain",150,200,0,"normal",120,"No",0.5,"upsloping",,,0
+"Budapest",51,"Male","atypical angina",125,188,0,"normal",145,"No",0,,,,0
+"Budapest",51,"Male","atypical angina",130,224,0,"normal",150,"No",0,,,,0
+"Budapest",51,"Male","asymptomatic",130,179,0,"normal",100,"No",0,,,"reversable defect",0
+"Budapest",52,"Female","atypical angina",120,210,0,"normal",148,"No",0,,,,0
+"Budapest",52,"Female","atypical angina",140,,0,"normal",140,"No",0,,,,0
+"Budapest",52,"Female","non-anginal pain",125,272,0,"normal",139,"No",0,,,,0
+"Budapest",52,"Female","asymptomatic",130,180,0,"normal",140,"Yes",1.5,"flat",,,0
+"Budapest",52,"Male","atypical angina",120,284,0,"normal",118,"No",0,,,,0
+"Budapest",52,"Male","atypical angina",140,100,0,"normal",138,"Yes",0,,,,0
+"Budapest",52,"Male","atypical angina",160,196,0,"normal",165,"No",0,,,,0
+"Budapest",52,"Male","non-anginal pain",140,259,0,"ST-T wave abnormality",170,"No",0,,,,0
+"Budapest",53,"Female","atypical angina",113,468,,"normal",127,"No",0,,,,0
+"Budapest",53,"Female","atypical angina",140,216,0,"normal",142,"Yes",2,"flat",,,0
+"Budapest",53,"Female","non-anginal pain",120,274,0,"normal",130,"No",0,,,,0
+"Budapest",53,"Male","atypical angina",120,,0,"normal",132,"No",0,,,,0
+"Budapest",53,"Male","atypical angina",140,320,0,"normal",162,"No",0,,,,0
+"Budapest",53,"Male","non-anginal pain",120,195,0,"normal",140,"No",0,,,,0
+"Budapest",53,"Male","asymptomatic",124,260,0,"ST-T wave abnormality",112,"Yes",3,"flat",,,0
+"Budapest",53,"Male","asymptomatic",130,182,0,"normal",148,"No",0,,,,0
+"Budapest",53,"Male","asymptomatic",140,243,0,"normal",155,"No",0,,,,0
+"Budapest",54,"Female","atypical angina",120,221,0,"normal",138,"No",1,"upsloping",,,0
+"Budapest",54,"Female","atypical angina",120,230,1,"normal",140,"No",0,,,,0
+"Budapest",54,"Female","atypical angina",120,273,0,"normal",150,"No",1.5,"flat",,,0
+"Budapest",54,"Female","atypical angina",130,253,0,"ST-T wave abnormality",155,"No",0,,,,0
+"Budapest",54,"Female","atypical angina",140,309,,"ST-T wave abnormality",140,"No",0,,,,0
+"Budapest",54,"Female","atypical angina",150,230,0,"normal",130,"No",0,,,,0
+"Budapest",54,"Female","atypical angina",160,312,0,"normal",130,"No",0,,,,0
+"Budapest",54,"Male","typical angina",120,171,0,"normal",137,"No",2,"upsloping",,,0
+"Budapest",54,"Male","atypical angina",110,208,0,"normal",142,"No",0,,,,0
+"Budapest",54,"Male","atypical angina",120,238,0,"normal",154,"No",0,,,,0
+"Budapest",54,"Male","atypical angina",120,246,0,"normal",110,"No",0,,,,0
+"Budapest",54,"Male","atypical angina",160,195,0,"ST-T wave abnormality",130,"No",1,"upsloping",,,0
+"Budapest",54,"Male","atypical angina",160,305,0,"normal",175,"No",0,,,,0
+"Budapest",54,"Male","non-anginal pain",120,217,0,"normal",137,"No",0,,,,0
+"Budapest",54,"Male","non-anginal pain",150,,0,"normal",122,"No",0,,,,0
+"Budapest",54,"Male","asymptomatic",150,365,0,"ST-T wave abnormality",134,"No",1,"upsloping",,,0
+"Budapest",55,"Female","atypical angina",110,344,0,"ST-T wave abnormality",160,"No",0,,,,0
+"Budapest",55,"Female","atypical angina",122,320,0,"normal",155,"No",0,,,,0
+"Budapest",55,"Female","atypical angina",130,394,0,"probable/definite hypertrophy",150,"No",0,,,,0
+"Budapest",55,"Male","atypical angina",120,256,1,"normal",137,"No",0,,,"reversable defect",0
+"Budapest",55,"Male","atypical angina",140,196,0,"normal",150,"No",0,,,"reversable defect",0
+"Budapest",55,"Male","atypical angina",145,326,0,"normal",155,"No",0,,,,0
+"Budapest",55,"Male","non-anginal pain",110,277,0,"normal",160,"No",0,,,,0
+"Budapest",55,"Male","non-anginal pain",120,220,0,"probable/definite hypertrophy",134,"No",0,,,,0
+"Budapest",55,"Male","asymptomatic",120,270,0,"normal",140,"No",0,,,,0
+"Budapest",55,"Male","asymptomatic",140,229,0,"normal",110,"Yes",0.5,"flat",,,0
+"Budapest",56,"Female","non-anginal pain",130,219,,"ST-T wave abnormality",164,"No",0,,,"reversable defect",0
+"Budapest",56,"Male","atypical angina",130,184,0,"normal",100,"No",0,,,,0
+"Budapest",56,"Male","non-anginal pain",130,,0,"normal",114,"No",0,,,,0
+"Budapest",56,"Male","non-anginal pain",130,276,0,"normal",128,"Yes",1,"upsloping",,"fixed defect",0
+"Budapest",56,"Male","asymptomatic",120,85,0,"normal",140,"No",0,,,,0
+"Budapest",57,"Female","typical angina",130,308,0,"normal",98,"No",1,"flat",,,0
+"Budapest",57,"Female","asymptomatic",180,347,0,"ST-T wave abnormality",126,"Yes",0.8,"flat",,,0
+"Budapest",57,"Male","atypical angina",140,260,1,"normal",140,"No",0,,,"fixed defect",0
+"Budapest",58,"Male","atypical angina",130,230,0,"normal",150,"No",0,,,,0
+"Budapest",58,"Male","atypical angina",130,251,0,"normal",110,"No",0,,,,0
+"Budapest",58,"Male","non-anginal pain",140,179,0,"normal",160,"No",0,,,,0
+"Budapest",58,"Male","asymptomatic",135,222,0,"normal",100,"No",0,,,,0
+"Budapest",59,"Female","atypical angina",130,188,0,"normal",124,"No",1,"flat",,,0
+"Budapest",59,"Male","atypical angina",140,287,0,"normal",150,"No",0,,,,0
+"Budapest",59,"Male","non-anginal pain",130,318,0,"normal",120,"Yes",1,"flat",,"normal",0
+"Budapest",59,"Male","non-anginal pain",180,213,0,"normal",100,"No",0,,,,0
+"Budapest",59,"Male","asymptomatic",140,,0,"normal",140,"No",0,,0,,0
+"Budapest",60,"Male","non-anginal pain",120,246,0,"probable/definite hypertrophy",135,"No",0,,,,0
+"Budapest",61,"Female","asymptomatic",130,294,0,"ST-T wave abnormality",120,"Yes",1,"flat",,,0
+"Budapest",61,"Male","asymptomatic",125,292,0,"ST-T wave abnormality",115,"Yes",0,,,,0
+"Budapest",62,"Female","typical angina",160,193,0,"normal",116,"No",0,,,,0
+"Budapest",62,"Male","atypical angina",140,271,0,"normal",152,"No",1,"upsloping",,,0
+"Budapest",31,"Male","asymptomatic",120,270,0,"normal",153,"Yes",1.5,"flat",,,1
+"Budapest",33,"Female","asymptomatic",100,246,0,"normal",150,"Yes",1,"flat",,,1
+"Budapest",34,"Male","typical angina",140,156,0,"normal",180,"No",0,,,,1
+"Budapest",35,"Male","atypical angina",110,257,0,"normal",140,"No",0,,,,1
+"Budapest",36,"Male","atypical angina",120,267,0,"normal",160,"No",3,"flat",,,1
+"Budapest",37,"Male","asymptomatic",140,207,0,"normal",130,"Yes",1.5,"flat",,,1
+"Budapest",38,"Male","asymptomatic",110,196,0,"normal",166,"No",0,,,,1
+"Budapest",38,"Male","asymptomatic",120,282,0,"normal",170,"No",0,,,,1
+"Budapest",38,"Male","asymptomatic",92,117,0,"normal",134,"Yes",2.5,"flat",,,1
+"Budapest",40,"Male","asymptomatic",120,466,,"normal",152,"Yes",1,"flat",,"fixed defect",1
+"Budapest",41,"Male","asymptomatic",110,289,0,"normal",170,"No",0,,,"fixed defect",1
+"Budapest",41,"Male","asymptomatic",120,237,,"normal",138,"Yes",1,"flat",,,1
+"Budapest",43,"Male","asymptomatic",150,247,0,"normal",130,"Yes",2,"flat",,,1
+"Budapest",46,"Male","asymptomatic",110,202,0,"normal",150,"Yes",0,,,,1
+"Budapest",46,"Male","asymptomatic",118,186,0,"normal",124,"No",0,,,"reversable defect",1
+"Budapest",46,"Male","asymptomatic",120,277,0,"normal",125,"Yes",1,"flat",,,1
+"Budapest",47,"Male","non-anginal pain",140,193,0,"normal",145,"Yes",1,"flat",,,1
+"Budapest",47,"Male","asymptomatic",150,226,0,"normal",98,"Yes",1.5,"flat",0,"reversable defect",1
+"Budapest",48,"Male","asymptomatic",106,263,1,"normal",110,"No",0,,,,1
+"Budapest",48,"Male","asymptomatic",120,260,0,"normal",115,"No",2,"flat",,,1
+"Budapest",48,"Male","asymptomatic",160,268,0,"normal",103,"Yes",1,"flat",,,1
+"Budapest",49,"Female","non-anginal pain",160,180,0,"normal",156,"No",1,"flat",,,1
+"Budapest",49,"Male","non-anginal pain",115,265,0,"normal",175,"No",0,,,,1
+"Budapest",49,"Male","asymptomatic",130,206,0,"normal",170,"No",0,,,,1
+"Budapest",50,"Female","non-anginal pain",140,288,0,"normal",140,"Yes",0,,,"reversable defect",1
+"Budapest",50,"Male","asymptomatic",145,264,0,"normal",150,"No",0,,,,1
+"Budapest",51,"Female","asymptomatic",160,303,0,"normal",150,"Yes",1,"flat",,,1
+"Budapest",52,"Male","asymptomatic",130,225,0,"normal",120,"Yes",2,"flat",,,1
+"Budapest",54,"Male","asymptomatic",125,216,0,"normal",140,"No",0,,,,1
+"Budapest",54,"Male","asymptomatic",125,224,0,"normal",122,"No",2,"flat",,,1
+"Budapest",55,"Male","asymptomatic",140,201,0,"normal",130,"Yes",3,"flat",,,1
+"Budapest",57,"Male","atypical angina",140,265,0,"ST-T wave abnormality",145,"Yes",1,"flat",,,1
+"Budapest",58,"Male","non-anginal pain",130,213,0,"ST-T wave abnormality",140,"No",0,,,"fixed defect",1
+"Budapest",59,"Female","asymptomatic",130,338,1,"ST-T wave abnormality",130,"Yes",1.5,"flat",,,1
+"Budapest",60,"Male","asymptomatic",100,248,0,"normal",125,"No",1,"flat",,,1
+"Budapest",63,"Male","asymptomatic",150,223,0,"normal",115,"No",0,,,,1
+"Budapest",65,"Male","asymptomatic",140,306,1,"normal",87,"Yes",1.5,"flat",,,1
+"Budapest",32,"Male","asymptomatic",118,529,0,"normal",130,"No",0,,,,1
+"Budapest",38,"Male","asymptomatic",110,,0,"normal",150,"Yes",1,"flat",,,1
+"Budapest",39,"Male","asymptomatic",110,280,0,"normal",150,"No",0,,,"fixed defect",1
+"Budapest",40,"Female","asymptomatic",150,392,0,"normal",130,"No",2,"flat",,"fixed defect",1
+"Budapest",43,"Male","typical angina",120,291,0,"ST-T wave abnormality",155,"No",0,,,,1
+"Budapest",45,"Male","asymptomatic",130,219,0,"ST-T wave abnormality",130,"Yes",1,"flat",,,1
+"Budapest",46,"Male","asymptomatic",120,231,0,"normal",115,"Yes",0,,,,1
+"Budapest",46,"Male","asymptomatic",130,222,0,"normal",112,"No",0,,,,1
+"Budapest",48,"Male","asymptomatic",122,275,1,"ST-T wave abnormality",150,"Yes",2,"downsloping",,,1
+"Budapest",48,"Male","asymptomatic",160,193,0,"normal",102,"Yes",3,"flat",,,1
+"Budapest",48,"Male","asymptomatic",160,329,0,"normal",92,"Yes",1.5,"flat",,,1
+"Budapest",48,"Male","asymptomatic",160,355,0,"normal",99,"Yes",2,"flat",,,1
+"Budapest",50,"Male","asymptomatic",130,233,0,"normal",121,"Yes",2,"flat",,"reversable defect",1
+"Budapest",52,"Male","asymptomatic",120,182,0,"normal",150,"No",0,,,,1
+"Budapest",52,"Male","asymptomatic",170,,0,"normal",126,"Yes",1.5,"flat",,,1
+"Budapest",53,"Male","asymptomatic",120,246,0,"normal",116,"Yes",0,,,,1
+"Budapest",54,"Male","non-anginal pain",120,237,0,"normal",150,"Yes",1.5,,,"reversable defect",1
+"Budapest",54,"Male","asymptomatic",130,242,0,"normal",91,"Yes",1,"flat",,,1
+"Budapest",54,"Male","asymptomatic",130,603,1,"normal",125,"Yes",1,"flat",,,1
+"Budapest",54,"Male","asymptomatic",140,,0,"normal",118,"Yes",0,,,,1
+"Budapest",54,"Male","asymptomatic",200,198,0,"normal",142,"Yes",2,"flat",,,1
+"Budapest",55,"Male","asymptomatic",140,268,0,"normal",128,"Yes",1.5,"flat",,,1
+"Budapest",56,"Male","asymptomatic",150,213,1,"normal",125,"Yes",1,"flat",,,1
+"Budapest",57,"Male","asymptomatic",150,255,0,"normal",92,"Yes",3,"flat",,,1
+"Budapest",58,"Male","non-anginal pain",160,211,1,"ST-T wave abnormality",92,"No",0,,,,1
+"Budapest",58,"Male","asymptomatic",130,263,0,"normal",140,"Yes",2,"flat",,,1
+"Budapest",41,"Male","asymptomatic",130,172,0,"ST-T wave abnormality",130,"No",2,"flat",,,1
+"Budapest",43,"Male","asymptomatic",120,175,0,"normal",120,"Yes",1,"flat",,"reversable defect",1
+"Budapest",44,"Male","atypical angina",150,288,0,"normal",150,"Yes",3,"flat",,,1
+"Budapest",44,"Male","asymptomatic",130,290,0,"normal",100,"Yes",2,"flat",,,1
+"Budapest",46,"Male","typical angina",140,272,1,"normal",175,"No",2,"flat",,,1
+"Budapest",47,"Female","non-anginal pain",135,248,1,"normal",170,"No",0,,,,1
+"Budapest",48,"Female","asymptomatic",138,214,0,"normal",108,"Yes",1.5,"flat",,,1
+"Budapest",49,"Male","asymptomatic",130,341,0,"normal",120,"Yes",1,"flat",,,1
+"Budapest",49,"Male","asymptomatic",140,234,0,"normal",140,"Yes",1,"flat",,,1
+"Budapest",51,"Male","non-anginal pain",135,160,0,"normal",150,"No",2,"flat",,,1
+"Budapest",52,"Male","asymptomatic",112,342,0,"ST-T wave abnormality",96,"Yes",1,"flat",,,1
+"Budapest",52,"Male","asymptomatic",130,298,0,"normal",110,"Yes",1,"flat",,,1
+"Budapest",52,"Male","asymptomatic",140,404,0,"normal",124,"Yes",2,"flat",,,1
+"Budapest",52,"Male","asymptomatic",160,246,0,"ST-T wave abnormality",82,"Yes",4,"flat",,,1
+"Budapest",53,"Male","non-anginal pain",145,518,0,"normal",130,"No",0,,,,1
+"Budapest",53,"Male","asymptomatic",180,285,0,"ST-T wave abnormality",120,"Yes",1.5,"flat",,,1
+"Budapest",54,"Male","asymptomatic",140,216,0,"normal",105,"No",1.5,"flat",,,1
+"Budapest",55,"Male","typical angina",140,295,0,,136,"No",0,,,,1
+"Budapest",55,"Male","atypical angina",160,292,1,"normal",143,"Yes",2,"flat",,,1
+"Budapest",55,"Male","asymptomatic",145,248,0,"normal",96,"Yes",2,"flat",,,1
+"Budapest",56,"Female","atypical angina",120,279,0,"normal",150,"No",1,"flat",,,1
+"Budapest",56,"Male","asymptomatic",150,230,0,"ST-T wave abnormality",124,"Yes",1.5,"flat",,,1
+"Budapest",56,"Male","asymptomatic",170,388,0,"ST-T wave abnormality",122,"Yes",2,"flat",,,1
+"Budapest",58,"Male","atypical angina",136,164,0,"ST-T wave abnormality",99,"Yes",2,"flat",,,1
+"Budapest",59,"Male","asymptomatic",130,,0,"normal",125,"No",0,,,,1
+"Budapest",59,"Male","asymptomatic",140,264,1,"probable/definite hypertrophy",119,"Yes",0,,,,1
+"Budapest",65,"Male","asymptomatic",170,263,1,"normal",112,"Yes",2,"flat",,,1
+"Budapest",66,"Male","asymptomatic",140,,0,"normal",94,"Yes",1,"flat",,,1
+"Budapest",41,"Male","asymptomatic",120,336,0,"normal",118,"Yes",3,"flat",,,1
+"Budapest",43,"Male","asymptomatic",140,288,0,"normal",135,"Yes",2,"flat",,,1
+"Budapest",44,"Male","asymptomatic",135,491,0,"normal",135,"No",0,,,,1
+"Budapest",47,"Female","asymptomatic",120,205,0,"normal",98,"Yes",2,"flat",,"fixed defect",1
+"Budapest",47,"Male","asymptomatic",160,291,0,"ST-T wave abnormality",158,"Yes",3,"flat",,,1
+"Budapest",49,"Male","asymptomatic",128,212,0,"normal",96,"Yes",0,,,,1
+"Budapest",49,"Male","asymptomatic",150,222,0,"normal",122,"No",2,"flat",,,1
+"Budapest",50,"Male","asymptomatic",140,231,0,"ST-T wave abnormality",140,"Yes",5,"flat",,,1
+"Budapest",50,"Male","asymptomatic",140,341,0,"ST-T wave abnormality",125,"Yes",2.5,"flat",,,1
+"Budapest",52,"Male","asymptomatic",140,266,0,"normal",134,"Yes",2,"flat",,,1
+"Budapest",52,"Male","asymptomatic",160,331,0,"normal",94,"Yes",2.5,,,,1
+"Budapest",54,"Female","non-anginal pain",130,294,0,"ST-T wave abnormality",100,"Yes",0,"flat",,,1
+"Budapest",56,"Male","asymptomatic",155,342,1,"normal",150,"Yes",3,"flat",,,1
+"Budapest",58,"Female","atypical angina",180,393,0,"normal",110,"Yes",1,"flat",,"reversable defect",1
+"Budapest",65,"Male","asymptomatic",130,275,0,"ST-T wave abnormality",115,"Yes",1,"flat",,,1
+"Switzerland",32,"Male","typical angina",95,0,,"normal",127,"No",0.7,"upsloping",,,1
+"Switzerland",34,"Male","asymptomatic",115,0,,,154,"No",0.2,"upsloping",,,1
+"Switzerland",35,"Male","asymptomatic",,0,,"normal",130,"Yes",,,,"reversable defect",3
+"Switzerland",36,"Male","asymptomatic",110,0,,"normal",125,"Yes",1,"flat",,"fixed defect",1
+"Switzerland",38,"Female","asymptomatic",105,0,,"normal",166,"No",2.8,"upsloping",,,2
+"Switzerland",38,"Female","asymptomatic",110,0,0,"normal",156,"No",0,"flat",,"normal",1
+"Switzerland",38,"Male","non-anginal pain",100,0,,"normal",179,"No",-1.1,"upsloping",,,0
+"Switzerland",38,"Male","non-anginal pain",115,0,0,"normal",128,"Yes",0,"flat",,"reversable defect",1
+"Switzerland",38,"Male","asymptomatic",135,0,,"normal",150,"No",0,,,"normal",2
+"Switzerland",38,"Male","asymptomatic",150,0,,"normal",120,"Yes",,,,"normal",1
+"Switzerland",40,"Male","asymptomatic",95,0,,"ST-T wave abnormality",144,"No",0,"upsloping",,,2
+"Switzerland",41,"Male","asymptomatic",125,0,,"normal",176,"No",1.6,"upsloping",,,2
+"Switzerland",42,"Male","asymptomatic",105,0,,"normal",128,"Yes",-1.5,"downsloping",,,1
+"Switzerland",42,"Male","asymptomatic",145,0,0,"normal",99,"Yes",0,"flat",,,2
+"Switzerland",43,"Male","asymptomatic",100,0,,"normal",122,"No",1.5,"downsloping",,,3
+"Switzerland",43,"Male","asymptomatic",115,0,0,"normal",145,"Yes",2,"flat",,"reversable defect",4
+"Switzerland",43,"Male","asymptomatic",140,0,0,"ST-T wave abnormality",140,"Yes",0.5,"upsloping",,"reversable defect",2
+"Switzerland",45,"Male","non-anginal pain",110,0,,"normal",138,"No",-0.1,"upsloping",,,0
+"Switzerland",46,"Male","asymptomatic",100,0,,"ST-T wave abnormality",133,"No",-2.6,"flat",,,1
+"Switzerland",46,"Male","asymptomatic",115,0,0,"normal",113,"Yes",1.5,"flat",,"reversable defect",1
+"Switzerland",47,"Male","non-anginal pain",110,0,,"normal",120,"Yes",0,,,"normal",1
+"Switzerland",47,"Male","non-anginal pain",155,0,0,"normal",118,"Yes",1,"flat",,"normal",3
+"Switzerland",47,"Male","asymptomatic",110,0,,"ST-T wave abnormality",149,"No",2.1,"upsloping",,,2
+"Switzerland",47,"Male","asymptomatic",160,0,0,"normal",124,"Yes",0,"flat",,"reversable defect",1
+"Switzerland",48,"Male","asymptomatic",115,0,,"normal",128,"No",0,"flat",,"fixed defect",2
+"Switzerland",50,"Female","asymptomatic",160,0,,"normal",110,"No",0,,,"normal",1
+"Switzerland",50,"Male","asymptomatic",115,0,0,"normal",120,"Yes",0.5,"flat",,"fixed defect",3
+"Switzerland",50,"Male","asymptomatic",120,0,0,"ST-T wave abnormality",156,"Yes",0,"upsloping",,"fixed defect",3
+"Switzerland",50,"Male","asymptomatic",145,0,,"normal",139,"Yes",0.7,"flat",,,1
+"Switzerland",51,"Female","asymptomatic",120,0,,"normal",127,"Yes",1.5,"upsloping",,,2
+"Switzerland",51,"Male","asymptomatic",110,0,,"normal",92,"No",0,"flat",,,4
+"Switzerland",51,"Male","asymptomatic",120,0,1,"normal",104,"No",0,"flat",,"normal",3
+"Switzerland",51,"Male","asymptomatic",130,0,,"normal",170,"No",-0.7,"upsloping",,,2
+"Switzerland",51,"Male","asymptomatic",130,0,,"ST-T wave abnormality",163,"No",0,,,"reversable defect",1
+"Switzerland",51,"Male","asymptomatic",140,0,0,"normal",60,"No",0,"flat",,"normal",2
+"Switzerland",51,"Male","asymptomatic",95,0,,"normal",126,"No",2.2,"flat",,,2
+"Switzerland",52,"Male","asymptomatic",130,0,,"normal",120,"No",0,"flat",,"reversable defect",2
+"Switzerland",52,"Male","asymptomatic",135,0,,"normal",128,"Yes",2,"flat",,"reversable defect",2
+"Switzerland",52,"Male","asymptomatic",165,0,,"normal",122,"Yes",1,"upsloping",,"reversable defect",2
+"Switzerland",52,"Male","asymptomatic",95,0,,"normal",82,"Yes",,,,,2
+"Switzerland",53,"Male","atypical angina",120,0,0,"normal",95,"No",0,"flat",,"normal",3
+"Switzerland",53,"Male","atypical angina",130,0,,"ST-T wave abnormality",120,"No",0.7,"downsloping",,,0
+"Switzerland",53,"Male","non-anginal pain",105,0,0,"normal",115,"No",0,"flat",,"reversable defect",1
+"Switzerland",53,"Male","non-anginal pain",160,0,,"probable/definite hypertrophy",122,"Yes",0,,,"reversable defect",1
+"Switzerland",53,"Male","asymptomatic",120,0,,"normal",120,"No",0,"flat",,"reversable defect",1
+"Switzerland",53,"Male","asymptomatic",125,0,,"normal",120,"No",1.5,"upsloping",,,4
+"Switzerland",53,"Male","asymptomatic",130,0,0,"probable/definite hypertrophy",135,"Yes",1,"flat",,"reversable defect",2
+"Switzerland",53,"Male","asymptomatic",80,0,,"normal",141,"Yes",2,"downsloping",,,0
+"Switzerland",54,"Male","asymptomatic",120,0,0,"normal",155,"No",0,"flat",,"reversable defect",2
+"Switzerland",54,"Male","asymptomatic",130,0,,"normal",110,"Yes",3,"flat",,"reversable defect",3
+"Switzerland",54,"Male","asymptomatic",180,0,,"normal",150,"No",1.5,"flat",,"reversable defect",1
+"Switzerland",55,"Male","atypical angina",140,0,,"ST-T wave abnormality",150,"No",0.2,"upsloping",,,0
+"Switzerland",55,"Male","asymptomatic",115,0,,"normal",155,"No",0.1,"flat",,,1
+"Switzerland",55,"Male","asymptomatic",120,0,0,"ST-T wave abnormality",92,"No",0.3,"upsloping",,"reversable defect",4
+"Switzerland",55,"Male","asymptomatic",140,0,0,"normal",83,"No",0,"flat",,"reversable defect",2
+"Switzerland",56,"Male","non-anginal pain",120,0,0,"normal",97,"No",0,"flat",,"reversable defect",0
+"Switzerland",56,"Male","non-anginal pain",125,0,,"normal",98,"No",-2,"flat",,"reversable defect",2
+"Switzerland",56,"Male","non-anginal pain",155,0,0,"ST-T wave abnormality",99,"No",0,"flat",,"normal",2
+"Switzerland",56,"Male","asymptomatic",115,0,,"ST-T wave abnormality",82,"No",-1,"upsloping",,,1
+"Switzerland",56,"Male","asymptomatic",120,0,0,"ST-T wave abnormality",100,"Yes",-1,"downsloping",,"reversable defect",2
+"Switzerland",56,"Male","asymptomatic",120,0,0,"ST-T wave abnormality",148,"No",0,"flat",,,2
+"Switzerland",56,"Male","asymptomatic",125,0,1,"normal",103,"Yes",1,"flat",,"reversable defect",3
+"Switzerland",56,"Male","asymptomatic",140,0,,"normal",121,"Yes",1.8,"upsloping",,,1
+"Switzerland",57,"Male","non-anginal pain",105,0,,"normal",148,"No",0.3,"flat",,,1
+"Switzerland",57,"Male","asymptomatic",110,0,,"ST-T wave abnormality",131,"Yes",1.4,"upsloping",1,,3
+"Switzerland",57,"Male","asymptomatic",140,0,0,"normal",120,"Yes",2,"flat",,"fixed defect",2
+"Switzerland",57,"Male","asymptomatic",140,0,,"normal",100,"Yes",0,,,"fixed defect",3
+"Switzerland",57,"Male","asymptomatic",160,0,,"normal",98,"Yes",2,"flat",,"reversable defect",2
+"Switzerland",57,"Male","asymptomatic",95,0,,"normal",182,"No",0.7,"downsloping",,,1
+"Switzerland",58,"Male","asymptomatic",115,0,,"normal",138,"No",0.5,"upsloping",,,1
+"Switzerland",58,"Male","asymptomatic",130,0,0,"ST-T wave abnormality",100,"Yes",1,"flat",,"fixed defect",4
+"Switzerland",58,"Male","asymptomatic",170,0,,"ST-T wave abnormality",105,"Yes",0,,,"normal",1
+"Switzerland",59,"Male","non-anginal pain",125,0,,"normal",175,"No",2.6,"flat",,,1
+"Switzerland",59,"Male","asymptomatic",110,0,,"normal",94,"No",0,,,"fixed defect",3
+"Switzerland",59,"Male","asymptomatic",120,0,0,"normal",115,"No",0,"flat",,"normal",2
+"Switzerland",59,"Male","asymptomatic",125,0,,"normal",119,"Yes",0.9,"upsloping",,,1
+"Switzerland",59,"Male","asymptomatic",135,0,0,"normal",115,"Yes",1,"flat",,"reversable defect",1
+"Switzerland",60,"Male","non-anginal pain",115,0,,"normal",143,"No",2.4,"upsloping",,,1
+"Switzerland",60,"Male","asymptomatic",125,0,,"normal",110,"No",0.1,"upsloping",2,,3
+"Switzerland",60,"Male","asymptomatic",130,0,,"ST-T wave abnormality",130,"Yes",1.1,"downsloping",1,,1
+"Switzerland",60,"Male","asymptomatic",135,0,0,"normal",63,"Yes",0.5,"upsloping",,"reversable defect",3
+"Switzerland",60,"Male","asymptomatic",160,0,0,"ST-T wave abnormality",99,"Yes",0.5,"flat",,"reversable defect",3
+"Switzerland",60,"Male","asymptomatic",160,0,,"normal",149,"No",0.4,"flat",,,1
+"Switzerland",61,"Male","non-anginal pain",200,0,,"ST-T wave abnormality",70,"No",0,,,"normal",3
+"Switzerland",61,"Male","asymptomatic",105,0,,"normal",110,"Yes",1.5,"upsloping",,,1
+"Switzerland",61,"Male","asymptomatic",110,0,,"normal",113,"No",1.4,"flat",,,1
+"Switzerland",61,"Male","asymptomatic",125,0,0,"normal",105,"Yes",0,"downsloping",,"reversable defect",3
+"Switzerland",61,"Male","asymptomatic",130,0,0,"probable/definite hypertrophy",115,"No",0,"flat",,"reversable defect",3
+"Switzerland",61,"Male","asymptomatic",130,0,,"normal",77,"No",2.5,"flat",,,3
+"Switzerland",61,"Male","asymptomatic",150,0,0,"normal",105,"Yes",0,"flat",,"reversable defect",1
+"Switzerland",61,"Male","asymptomatic",150,0,0,"normal",117,"Yes",2,"flat",,"reversable defect",2
+"Switzerland",61,"Male","asymptomatic",160,0,1,"ST-T wave abnormality",145,"No",1,"flat",,"reversable defect",2
+"Switzerland",62,"Female","typical angina",140,0,,"normal",143,"No",0,,,"normal",2
+"Switzerland",62,"Female","asymptomatic",120,0,,"ST-T wave abnormality",123,"Yes",1.7,"downsloping",,,1
+"Switzerland",62,"Male","typical angina",120,0,,"probable/definite hypertrophy",134,"No",-0.8,"flat",2,,1
+"Switzerland",62,"Male","non-anginal pain",160,0,0,"normal",72,"Yes",0,"flat",,"normal",3
+"Switzerland",62,"Male","asymptomatic",115,0,,"normal",128,"Yes",2.5,"downsloping",,,2
+"Switzerland",62,"Male","asymptomatic",115,0,,"normal",72,"Yes",-0.5,"flat",,"normal",1
+"Switzerland",62,"Male","asymptomatic",150,0,,"ST-T wave abnormality",78,"No",2,"flat",,"reversable defect",3
+"Switzerland",63,"Male","asymptomatic",100,0,,"normal",109,"No",-0.9,"flat",,,1
+"Switzerland",63,"Male","asymptomatic",140,0,,"probable/definite hypertrophy",149,"No",2,"upsloping",,,2
+"Switzerland",63,"Male","asymptomatic",150,0,0,"normal",86,"Yes",2,"flat",,,3
+"Switzerland",63,"Male","asymptomatic",150,0,,"ST-T wave abnormality",154,"No",3.7,"upsloping",,,3
+"Switzerland",63,"Male","asymptomatic",185,0,0,"normal",98,"Yes",0,"upsloping",,"reversable defect",1
+"Switzerland",64,"Female","asymptomatic",200,0,0,"normal",140,"Yes",1,"flat",,"normal",3
+"Switzerland",64,"Female","asymptomatic",95,0,,"normal",145,"No",1.1,"downsloping",,,1
+"Switzerland",64,"Male","asymptomatic",110,0,,"normal",114,"Yes",1.3,"downsloping",,,1
+"Switzerland",65,"Male","asymptomatic",115,0,0,"normal",93,"Yes",0,"flat",,"reversable defect",1
+"Switzerland",65,"Male","asymptomatic",145,0,,"ST-T wave abnormality",67,"No",,,,"fixed defect",3
+"Switzerland",65,"Male","asymptomatic",155,0,,"normal",154,"No",1,"upsloping",,,0
+"Switzerland",65,"Male","asymptomatic",160,0,1,"ST-T wave abnormality",122,"No",,,,"reversable defect",3
+"Switzerland",66,"Female","asymptomatic",155,0,,"normal",90,"No",0,,,"reversable defect",1
+"Switzerland",66,"Male","asymptomatic",150,0,0,"normal",108,"Yes",2,"flat",,"reversable defect",3
+"Switzerland",67,"Male","typical angina",145,0,0,"probable/definite hypertrophy",125,"No",0,"flat",,"normal",2
+"Switzerland",68,"Male","asymptomatic",135,0,0,"ST-T wave abnormality",120,"Yes",0,"upsloping",,"reversable defect",3
+"Switzerland",68,"Male","asymptomatic",145,0,,"normal",136,"No",1.8,"upsloping",,,1
+"Switzerland",69,"Male","asymptomatic",135,0,0,"normal",130,"No",0,"flat",,"fixed defect",1
+"Switzerland",69,"Male","asymptomatic",,0,0,"ST-T wave abnormality",,,,,,"reversable defect",3
+"Switzerland",70,"Male","asymptomatic",115,0,0,"ST-T wave abnormality",92,"Yes",0,"flat",,"reversable defect",1
+"Switzerland",70,"Male","asymptomatic",140,0,1,"normal",157,"Yes",2,"flat",,"reversable defect",3
+"Switzerland",72,"Male","non-anginal pain",160,0,,"probable/definite hypertrophy",114,"No",1.6,"flat",2,,0
+"Switzerland",73,"Female","non-anginal pain",160,0,0,"ST-T wave abnormality",121,"No",0,"upsloping",,"normal",1
+"Switzerland",74,"Male","atypical angina",145,0,,"ST-T wave abnormality",123,"No",1.3,"upsloping",,,1
+"Long Beach",63,"Male","asymptomatic",140,260,0,"ST-T wave abnormality",112,"Yes",3,"flat",,,2
+"Long Beach",44,"Male","asymptomatic",130,209,0,"ST-T wave abnormality",127,"No",0,,,,0
+"Long Beach",60,"Male","asymptomatic",132,218,0,"ST-T wave abnormality",140,"Yes",1.5,"downsloping",,,2
+"Long Beach",55,"Male","asymptomatic",142,228,0,"ST-T wave abnormality",149,"Yes",2.5,"upsloping",,,1
+"Long Beach",66,"Male","non-anginal pain",110,213,1,"probable/definite hypertrophy",99,"Yes",1.3,"flat",,,0
+"Long Beach",66,"Male","non-anginal pain",120,0,0,"ST-T wave abnormality",120,"No",-0.5,"upsloping",,,0
+"Long Beach",65,"Male","asymptomatic",150,236,1,"ST-T wave abnormality",105,"Yes",0,,,,3
+"Long Beach",60,"Male","non-anginal pain",180,0,0,"ST-T wave abnormality",140,"Yes",1.5,"flat",,,0
+"Long Beach",60,"Male","non-anginal pain",120,0,,"normal",141,"Yes",2,"upsloping",,,3
+"Long Beach",60,"Male","atypical angina",160,267,1,"ST-T wave abnormality",157,"No",0.5,"flat",,,1
+"Long Beach",56,"Male","atypical angina",126,166,0,"ST-T wave abnormality",140,"No",0,,,,0
+"Long Beach",59,"Male","asymptomatic",140,0,0,"ST-T wave abnormality",117,"Yes",1,"flat",,,1
+"Long Beach",62,"Male","asymptomatic",110,0,0,"normal",120,"Yes",0.5,"flat",,"normal",1
+"Long Beach",63,"Male","non-anginal pain",,0,0,"probable/definite hypertrophy",,,,,,,1
+"Long Beach",57,"Male","asymptomatic",128,0,1,"ST-T wave abnormality",148,"Yes",1,"flat",,,1
+"Long Beach",62,"Male","asymptomatic",120,220,0,"ST-T wave abnormality",86,"No",0,,,,0
+"Long Beach",63,"Male","asymptomatic",170,177,0,"normal",84,"Yes",2.5,"downsloping",,,4
+"Long Beach",46,"Male","asymptomatic",110,236,0,"normal",125,"Yes",2,"flat",,,1
+"Long Beach",63,"Male","asymptomatic",126,0,0,"ST-T wave abnormality",120,"No",1.5,"downsloping",,,0
+"Long Beach",60,"Male","asymptomatic",152,0,0,"ST-T wave abnormality",118,"Yes",0,,,"reversable defect",0
+"Long Beach",58,"Male","asymptomatic",116,0,0,"normal",124,"No",1,"upsloping",,,2
+"Long Beach",64,"Male","asymptomatic",120,0,1,"ST-T wave abnormality",106,"No",2,"flat",,,1
+"Long Beach",63,"Male","non-anginal pain",130,0,0,"ST-T wave abnormality",111,"Yes",0,,,,3
+"Long Beach",74,"Male","non-anginal pain",,0,0,"normal",,,,,,,0
+"Long Beach",52,"Male","non-anginal pain",128,0,0,"ST-T wave abnormality",180,"No",3,"upsloping",,,2
+"Long Beach",69,"Male","asymptomatic",130,0,1,"ST-T wave abnormality",129,"No",1,"flat",,"fixed defect",2
+"Long Beach",51,"Male","asymptomatic",,0,1,"ST-T wave abnormality",,,,,,,2
+"Long Beach",60,"Male","asymptomatic",130,186,1,"ST-T wave abnormality",140,"Yes",0.5,"flat",,,1
+"Long Beach",56,"Male","asymptomatic",120,100,0,"normal",120,"Yes",1.5,"flat",0,"reversable defect",1
+"Long Beach",55,"Male","non-anginal pain",,228,0,"ST-T wave abnormality",,,,,,,3
+"Long Beach",54,"Male","asymptomatic",,0,0,"ST-T wave abnormality",,,,,,,3
+"Long Beach",77,"Male","asymptomatic",124,171,0,"ST-T wave abnormality",110,"Yes",2,"upsloping",,,3
+"Long Beach",63,"Male","asymptomatic",160,230,1,"normal",105,"Yes",1,"flat",,,3
+"Long Beach",55,"Male","non-anginal pain",0,0,0,"normal",155,"No",1.5,"flat",,,3
+"Long Beach",52,"Male","non-anginal pain",122,0,0,"normal",110,"Yes",2,"downsloping",,,2
+"Long Beach",64,"Male","asymptomatic",144,0,0,"ST-T wave abnormality",122,"Yes",1,"flat",,,3
+"Long Beach",60,"Male","asymptomatic",,281,0,"ST-T wave abnormality",,,,,,,2
+"Long Beach",60,"Male","asymptomatic",120,0,0,"normal",133,"Yes",2,"upsloping",,"reversable defect",0
+"Long Beach",58,"Male","asymptomatic",,203,1,"normal",,,,,,,1
+"Long Beach",59,"Male","asymptomatic",154,0,0,"ST-T wave abnormality",131,"Yes",1.5,,0,,0
+"Long Beach",61,"Male","non-anginal pain",120,0,0,"normal",80,"Yes",0,"flat",,,3
+"Long Beach",40,"Male","asymptomatic",125,0,1,"normal",165,"No",0,,,"reversable defect",1
+"Long Beach",61,"Male","asymptomatic",,0,1,"ST-T wave abnormality",86,"No",1.5,"flat",,"reversable defect",3
+"Long Beach",41,"Male","asymptomatic",104,0,0,"ST-T wave abnormality",111,"No",0,,,,0
+"Long Beach",57,"Male","asymptomatic",,277,1,"ST-T wave abnormality",,,,,,,4
+"Long Beach",63,"Male","asymptomatic",136,0,0,"normal",84,"Yes",0,,,"reversable defect",2
+"Long Beach",59,"Male","asymptomatic",122,233,0,"normal",117,"Yes",1.3,"downsloping",,,1
+"Long Beach",51,"Male","asymptomatic",128,0,0,"normal",107,"No",0,,,,0
+"Long Beach",59,"Male","non-anginal pain",,0,0,"normal",128,"Yes",2,"downsloping",,,2
+"Long Beach",42,"Male","non-anginal pain",134,240,,"normal",160,"No",0,,,,0
+"Long Beach",55,"Male","non-anginal pain",120,0,0,"ST-T wave abnormality",125,"Yes",2.5,"flat",,"reversable defect",1
+"Long Beach",63,"Female","atypical angina",,0,0,"normal",,,,,,,0
+"Long Beach",62,"Male","asymptomatic",152,153,0,"ST-T wave abnormality",97,"Yes",1.6,"upsloping",,"reversable defect",2
+"Long Beach",56,"Male","atypical angina",124,224,1,"normal",161,"No",2,"flat",,,0
+"Long Beach",53,"Male","asymptomatic",126,0,0,"normal",106,"No",0,,,,1
+"Long Beach",68,"Male","asymptomatic",138,0,0,"normal",130,"Yes",3,"flat",,,2
+"Long Beach",53,"Male","asymptomatic",154,0,,"ST-T wave abnormality",140,"Yes",1.5,"flat",,,2
+"Long Beach",60,"Male","non-anginal pain",,316,1,"ST-T wave abnormality",,,,,,,3
+"Long Beach",62,"Male","atypical angina",,0,0,"normal",,,,,,,0
+"Long Beach",59,"Male","asymptomatic",178,0,1,"probable/definite hypertrophy",120,"Yes",0,,,"reversable defect",1
+"Long Beach",51,"Male","asymptomatic",,218,1,"probable/definite hypertrophy",,,,,,,0
+"Long Beach",61,"Male","asymptomatic",110,0,,"normal",108,"Yes",2,"downsloping",,,2
+"Long Beach",57,"Male","asymptomatic",130,311,,"ST-T wave abnormality",148,"Yes",2,"flat",,,1
+"Long Beach",56,"Male","non-anginal pain",170,0,0,"probable/definite hypertrophy",123,"Yes",2.5,,,,4
+"Long Beach",58,"Male","atypical angina",126,0,1,"normal",110,"Yes",2,"flat",,,2
+"Long Beach",69,"Male","non-anginal pain",140,0,,"ST-T wave abnormality",118,"No",2.5,"downsloping",,,2
+"Long Beach",67,"Male","typical angina",142,270,1,"normal",125,"No",2.5,"upsloping",,,3
+"Long Beach",58,"Male","asymptomatic",120,0,0,"probable/definite hypertrophy",106,"Yes",1.5,"downsloping",,"reversable defect",1
+"Long Beach",65,"Male","asymptomatic",,0,0,"normal",,,,,,,1
+"Long Beach",63,"Male","atypical angina",,217,1,"ST-T wave abnormality",,,,,,,1
+"Long Beach",55,"Male","atypical angina",110,214,1,"ST-T wave abnormality",180,"No",,,,,0
+"Long Beach",57,"Male","asymptomatic",140,214,0,"ST-T wave abnormality",144,"Yes",2,"flat",,"fixed defect",2
+"Long Beach",65,"Male","typical angina",,252,0,"normal",,,,,,,0
+"Long Beach",54,"Male","asymptomatic",136,220,0,"normal",140,"Yes",3,"flat",,,3
+"Long Beach",72,"Male","non-anginal pain",120,214,0,"normal",102,"Yes",1,"flat",,,3
+"Long Beach",75,"Male","asymptomatic",170,203,1,"ST-T wave abnormality",108,"No",0,,,"reversable defect",1
+"Long Beach",49,"Male","typical angina",130,0,0,"ST-T wave abnormality",145,"No",3,"flat",,,2
+"Long Beach",51,"Male","non-anginal pain",,339,0,"normal",,,,,,,3
+"Long Beach",60,"Male","asymptomatic",142,216,0,"normal",110,"Yes",2.5,"flat",,,2
+"Long Beach",64,"Female","asymptomatic",142,276,0,"normal",140,"Yes",1,"flat",,"reversable defect",1
+"Long Beach",58,"Male","asymptomatic",132,458,1,"normal",69,"No",1,"downsloping",,,0
+"Long Beach",61,"Male","asymptomatic",146,241,0,"normal",148,"Yes",3,"downsloping",,,2
+"Long Beach",67,"Male","asymptomatic",160,384,1,"ST-T wave abnormality",130,"Yes",0,"flat",,,2
+"Long Beach",62,"Male","asymptomatic",135,297,0,"normal",130,"Yes",1,"flat",,,2
+"Long Beach",65,"Male","asymptomatic",136,248,0,"normal",140,"Yes",4,"downsloping",,,4
+"Long Beach",63,"Male","asymptomatic",130,308,0,"normal",138,"Yes",2,"flat",,,2
+"Long Beach",69,"Male","asymptomatic",140,208,0,"ST-T wave abnormality",140,"Yes",2,,,,3
+"Long Beach",51,"Male","asymptomatic",,227,1,"ST-T wave abnormality",,,,,,,0
+"Long Beach",62,"Male","asymptomatic",158,210,1,"normal",112,"Yes",3,"downsloping",,,1
+"Long Beach",55,"Male","non-anginal pain",,245,1,"ST-T wave abnormality",,,,,,,1
+"Long Beach",75,"Male","asymptomatic",136,225,0,"normal",112,"Yes",3,"flat",,,3
+"Long Beach",40,"Male","non-anginal pain",106,240,0,"normal",80,"Yes",0,,,"reversable defect",0
+"Long Beach",67,"Male","asymptomatic",120,0,1,"normal",150,"No",1.5,"downsloping",,,3
+"Long Beach",58,"Male","asymptomatic",110,198,0,"normal",110,"No",0,,,,1
+"Long Beach",60,"Male","asymptomatic",,195,0,"normal",,,,,,,0
+"Long Beach",63,"Male","asymptomatic",160,267,1,"ST-T wave abnormality",88,"Yes",2,,,,3
+"Long Beach",35,"Male","non-anginal pain",,161,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",62,"Male","typical angina",112,258,0,"ST-T wave abnormality",150,"Yes",,,,,1
+"Long Beach",43,"Male","asymptomatic",122,0,0,"normal",120,"No",0.5,"upsloping",,,1
+"Long Beach",63,"Male","non-anginal pain",130,0,1,"ST-T wave abnormality",160,"No",3,"flat",,,0
+"Long Beach",68,"Male","non-anginal pain",150,195,1,"normal",132,"No",0,,,"fixed defect",1
+"Long Beach",65,"Male","asymptomatic",150,235,0,"normal",120,"Yes",1.5,"flat",,,3
+"Long Beach",48,"Male","non-anginal pain",102,0,,"ST-T wave abnormality",110,"Yes",1,"downsloping",,,1
+"Long Beach",63,"Male","asymptomatic",96,305,0,"ST-T wave abnormality",121,"Yes",1,"upsloping",,,1
+"Long Beach",64,"Male","asymptomatic",130,223,0,"ST-T wave abnormality",128,"No",0.5,"flat",,,0
+"Long Beach",61,"Male","asymptomatic",120,282,0,"ST-T wave abnormality",135,"Yes",4,"downsloping",,"fixed defect",3
+"Long Beach",50,"Male","asymptomatic",144,349,0,"probable/definite hypertrophy",120,"Yes",1,"upsloping",,"reversable defect",1
+"Long Beach",59,"Male","asymptomatic",124,,0,"normal",117,"Yes",1,"flat",,,1
+"Long Beach",55,"Male","asymptomatic",150,160,0,"ST-T wave abnormality",150,"No",0,,,,0
+"Long Beach",45,"Male","non-anginal pain",,236,0,"normal",,,,,,,0
+"Long Beach",65,"Male","asymptomatic",,312,0,"probable/definite hypertrophy",,,,,,,3
+"Long Beach",61,"Male","atypical angina",,283,0,"normal",,,,,,,0
+"Long Beach",49,"Male","non-anginal pain",,142,0,"normal",,,,,,,3
+"Long Beach",72,"Male","asymptomatic",,211,0,"normal",,,,,,,1
+"Long Beach",50,"Male","asymptomatic",,218,0,"normal",,,,,,,1
+"Long Beach",64,"Male","asymptomatic",,306,1,"ST-T wave abnormality",,,,,,,3
+"Long Beach",55,"Male","asymptomatic",116,186,1,"ST-T wave abnormality",102,"No",0,,,,2
+"Long Beach",63,"Male","asymptomatic",110,252,0,"ST-T wave abnormality",140,"Yes",2,"flat",,,2
+"Long Beach",59,"Male","asymptomatic",125,222,0,"normal",135,"Yes",2.5,"downsloping",,,3
+"Long Beach",56,"Male","asymptomatic",,0,0,"probable/definite hypertrophy",,,,,,,1
+"Long Beach",62,"Male","non-anginal pain",,0,1,"ST-T wave abnormality",,,,,,,2
+"Long Beach",74,"Male","asymptomatic",150,258,1,"ST-T wave abnormality",130,"Yes",4,"downsloping",,,3
+"Long Beach",54,"Male","asymptomatic",130,202,1,"normal",112,"Yes",2,"flat",,,1
+"Long Beach",57,"Male","asymptomatic",110,197,0,"probable/definite hypertrophy",100,"No",0,,,,0
+"Long Beach",62,"Male","non-anginal pain",,204,0,"ST-T wave abnormality",,,,,,,1
+"Long Beach",76,"Male","non-anginal pain",104,,0,"probable/definite hypertrophy",120,"No",3.5,"downsloping",,,4
+"Long Beach",54,"Female","asymptomatic",138,274,0,"normal",105,"Yes",1.5,"flat",,,1
+"Long Beach",70,"Male","asymptomatic",170,192,0,"ST-T wave abnormality",129,"Yes",3,"downsloping",,,2
+"Long Beach",61,"Female","atypical angina",140,298,1,"normal",120,"Yes",0,,,"reversable defect",0
+"Long Beach",48,"Male","asymptomatic",,272,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",48,"Male","non-anginal pain",132,220,1,"ST-T wave abnormality",162,"No",0,,,"fixed defect",1
+"Long Beach",61,"Male","typical angina",142,200,1,"ST-T wave abnormality",100,"No",1.5,"downsloping",,,3
+"Long Beach",66,"Male","asymptomatic",112,261,0,"normal",140,"No",1.5,"upsloping",,,1
+"Long Beach",68,"Male","typical angina",,181,1,"ST-T wave abnormality",,,,,,,0
+"Long Beach",55,"Male","asymptomatic",172,260,0,"normal",73,"No",2,,,,3
+"Long Beach",62,"Male","non-anginal pain",120,220,0,"probable/definite hypertrophy",86,"No",0,,,,0
+"Long Beach",71,"Male","non-anginal pain",,221,0,"normal",,,,,,,3
+"Long Beach",74,"Male","typical angina",,216,1,"normal",,,,,,,3
+"Long Beach",53,"Male","non-anginal pain",155,175,1,"ST-T wave abnormality",160,"No",,,,"fixed defect",0
+"Long Beach",58,"Male","non-anginal pain",150,219,0,"ST-T wave abnormality",118,"Yes",0,,,,2
+"Long Beach",75,"Male","asymptomatic",160,310,1,"normal",112,"Yes",2,"downsloping",,"reversable defect",0
+"Long Beach",56,"Male","non-anginal pain",,208,1,"ST-T wave abnormality",,,,,,,4
+"Long Beach",58,"Male","non-anginal pain",,232,0,"ST-T wave abnormality",,,,,,,2
+"Long Beach",64,"Male","asymptomatic",134,273,0,"normal",102,"Yes",4,"downsloping",,,4
+"Long Beach",54,"Male","non-anginal pain",,203,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",54,"Male","atypical angina",,182,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",59,"Male","asymptomatic",140,274,0,"normal",154,"Yes",2,"flat",,,0
+"Long Beach",55,"Male","asymptomatic",,204,1,"ST-T wave abnormality",,,,,,,1
+"Long Beach",57,"Male","asymptomatic",144,270,1,"ST-T wave abnormality",160,"Yes",2,"flat",,,3
+"Long Beach",61,"Male","asymptomatic",,292,0,"ST-T wave abnormality",,,,,,,3
+"Long Beach",41,"Male","asymptomatic",150,171,0,"normal",128,"Yes",1.5,"flat",,,0
+"Long Beach",71,"Male","asymptomatic",130,221,0,"ST-T wave abnormality",115,"Yes",0,,,,3
+"Long Beach",38,"Male","asymptomatic",110,289,0,"normal",105,"Yes",1.5,"downsloping",,,1
+"Long Beach",55,"Male","asymptomatic",158,217,0,"normal",110,"Yes",2.5,"flat",,,1
+"Long Beach",56,"Male","asymptomatic",128,223,0,"ST-T wave abnormality",119,"Yes",2,"downsloping",,,2
+"Long Beach",69,"Male","asymptomatic",,,1,"normal",,,,,,,2
+"Long Beach",64,"Male","asymptomatic",150,193,0,"ST-T wave abnormality",135,"Yes",0.5,"flat",,,2
+"Long Beach",72,"Male","asymptomatic",160,,1,"probable/definite hypertrophy",130,"No",1.5,,,,2
+"Long Beach",69,"Male","asymptomatic",,210,1,"ST-T wave abnormality",,,,,,,2
+"Long Beach",56,"Male","asymptomatic",,282,1,"normal",,,,,,,1
+"Long Beach",62,"Male","asymptomatic",,170,0,"ST-T wave abnormality",120,"Yes",3,,,,4
+"Long Beach",67,"Male","asymptomatic",,369,0,"normal",,,,,,,3
+"Long Beach",57,"Male","asymptomatic",156,173,0,"probable/definite hypertrophy",119,"Yes",3,"downsloping",,,3
+"Long Beach",69,"Male","asymptomatic",,289,1,"ST-T wave abnormality",,,,,,,3
+"Long Beach",51,"Male","asymptomatic",,,1,"probable/definite hypertrophy",,,,,,"reversable defect",1
+"Long Beach",48,"Male","asymptomatic",140,,0,"normal",159,"Yes",1.5,"upsloping",,,3
+"Long Beach",69,"Male","asymptomatic",122,216,1,"probable/definite hypertrophy",84,"Yes",0,,,"reversable defect",2
+"Long Beach",69,"Male","non-anginal pain",,271,0,"probable/definite hypertrophy",,,,,,,0
+"Long Beach",64,"Male","asymptomatic",,244,1,"ST-T wave abnormality",,,,,,,2
+"Long Beach",57,"Male","atypical angina",180,285,1,"ST-T wave abnormality",120,"No",0.8,,,,1
+"Long Beach",53,"Male","asymptomatic",124,243,0,"normal",122,"Yes",2,"flat",,"reversable defect",1
+"Long Beach",37,"Male","non-anginal pain",118,240,0,"probable/definite hypertrophy",165,"No",1,"flat",,"normal",0
+"Long Beach",67,"Male","asymptomatic",140,219,0,"ST-T wave abnormality",122,"Yes",2,"flat",,"reversable defect",3
+"Long Beach",74,"Male","non-anginal pain",140,237,1,"normal",94,"No",0,,,,1
+"Long Beach",63,"Male","atypical angina",,165,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",58,"Male","asymptomatic",100,213,0,"ST-T wave abnormality",110,"No",0,,,,0
+"Long Beach",61,"Male","asymptomatic",190,287,1,"probable/definite hypertrophy",150,"Yes",2,"downsloping",,,4
+"Long Beach",64,"Male","asymptomatic",130,258,1,"probable/definite hypertrophy",130,"No",0,,,"fixed defect",2
+"Long Beach",58,"Male","asymptomatic",160,256,1,"probable/definite hypertrophy",113,"Yes",1,"upsloping",,,3
+"Long Beach",60,"Male","asymptomatic",130,186,1,"probable/definite hypertrophy",140,"Yes",0.5,"flat",,,1
+"Long Beach",57,"Male","asymptomatic",122,264,0,"probable/definite hypertrophy",100,"No",0,,,,1
+"Long Beach",55,"Male","non-anginal pain",,,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",55,"Male","asymptomatic",120,226,0,"probable/definite hypertrophy",127,"Yes",1.7,"downsloping",,"reversable defect",1
+"Long Beach",56,"Male","asymptomatic",130,203,1,"normal",98,"No",1.5,"flat",,"reversable defect",1
+"Long Beach",57,"Male","asymptomatic",130,207,0,"ST-T wave abnormality",96,"Yes",1,"flat",,,0
+"Long Beach",61,"Male","non-anginal pain",,284,0,"normal",,,,,,,1
+"Long Beach",61,"Male","non-anginal pain",120,337,0,"normal",98,"Yes",0,,,,3
+"Long Beach",58,"Male","non-anginal pain",150,219,0,"ST-T wave abnormality",118,"Yes",0,,,,2
+"Long Beach",74,"Male","asymptomatic",155,310,0,"normal",112,"Yes",1.5,"downsloping",,,2
+"Long Beach",68,"Male","non-anginal pain",134,254,1,"normal",151,"Yes",0,,,"normal",0
+"Long Beach",51,"Female","asymptomatic",114,258,1,"probable/definite hypertrophy",96,"No",1,"upsloping",,,0
+"Long Beach",62,"Male","asymptomatic",160,254,1,"ST-T wave abnormality",108,"Yes",3,"flat",,,4
+"Long Beach",53,"Male","asymptomatic",144,300,1,"ST-T wave abnormality",128,"Yes",1.5,"flat",,,3
+"Long Beach",62,"Male","asymptomatic",158,170,0,"ST-T wave abnormality",138,"Yes",0,,,,1
+"Long Beach",46,"Male","asymptomatic",134,310,0,"normal",126,"No",0,,,"normal",2
+"Long Beach",54,"Female","asymptomatic",127,333,1,"ST-T wave abnormality",154,"No",0,,,,1
+"Long Beach",62,"Male","typical angina",,139,0,"ST-T wave abnormality",,,,,,,0
+"Long Beach",55,"Male","asymptomatic",122,223,1,"ST-T wave abnormality",100,"No",0,,,"fixed defect",2
+"Long Beach",58,"Male","asymptomatic",,385,1,"probable/definite hypertrophy",,,,,,,0
+"Long Beach",62,"Male","atypical angina",120,254,0,"probable/definite hypertrophy",93,"Yes",0,,,,1
